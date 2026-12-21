@@ -11,6 +11,7 @@ export type Video = { title: string; place: string; src: string; poster: string;
 export type Feedback = { name: string; event: string; photo: string; text: string };
 export type Photo = { area: string; src: string; alt: string };
 export type Partner = { name: string; logo: string; group?: string };
+export type Faq = { q: string; a: string };
 
 export type Site = {
   meta: { title: string; description: string };
@@ -22,6 +23,7 @@ export type Site = {
   videos: { eyebrow: string; heading: string; facebookLabel: string; moreLabel: string; pageEyebrow: string; pageHeading: string; items: Video[] };
   feedback: { eyebrow: string; heading: string; percent: string; statLabel: string; url: string; moreLabel?: string; items: Feedback[] };
   gallery: { eyebrow: string; heading: string; moreLabel: string; pageEyebrow: string; pageHeading: string; items: Photo[] };
+  faq?: { eyebrow: string; heading: string; items: Faq[] };
   inquiry: { eyebrow: string; heading: string; email: string; eventTypes: string[]; submitLabel: string };
   footer: { copyright: string };
 };

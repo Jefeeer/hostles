@@ -380,6 +380,40 @@
       }
     ]
   },
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Good to know",
+    "items": [
+      {
+        "q": "Who is Host Lester?",
+        "a": "Host Lester (Mark Lester S. Agellon) is a professional wedding host, events emcee and voice-over talent based in the Tagaytay and Cavite area of the Philippines. He has been hosting weddings and special occasions since 2014."
+      },
+      {
+        "q": "What kinds of events does Host Lester host?",
+        "a": "Weddings, debuts, corporate events, birthdays and other private celebrations. He also does voice-over work."
+      },
+      {
+        "q": "Where does Host Lester work?",
+        "a": "Mostly in Tagaytay, Cavite and Batangas, at venues such as Hillcreek Gardens, Alta Terra Hotel, Elia Events Place, Hacienda Solange, Jardin de Milagros and Kayama Mountain Resort. For events farther away, include your venue in the inquiry and Lester will confirm travel."
+      },
+      {
+        "q": "How much does it cost to book Host Lester?",
+        "a": "Rates depend on the type of event, the date, the venue and the length of the program, so every quote is made for your event. Send your details through the inquiry form below to get one."
+      },
+      {
+        "q": "How do I check if Host Lester is available on my date?",
+        "a": "Fill in the inquiry form below with your event type, date, venue and start time. Fully booked dates are flagged right away; if your date is open, it is held for you while Lester gets back to you."
+      },
+      {
+        "q": "What do clients say about Host Lester?",
+        "a": "100% of reviewers on his Facebook page recommend him, across 37 reviews. You can read them on Facebook or in the feedback section above."
+      },
+      {
+        "q": "Can I watch Host Lester hosting?",
+        "a": "Yes. His reels and event clips are on the videos page, and on Facebook, Instagram and TikTok (@hostlester)."
+      }
+    ]
+  },
   "inquiry": {
     "eyebrow": "Inquiry",
     "heading": "Check availability",

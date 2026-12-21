@@ -172,6 +172,93 @@ Google trusts a site more when other sites link to it.
 
 ---
 
+## Part 7: Bing Webmaster Tools (5 minutes, important for ChatGPT)
+
+**ChatGPT search and Microsoft Copilot use Bing's index, not Google's.** If the site isn't in Bing, ChatGPT can't find it.
+
+1. Go to <https://www.bing.com/webmasters> and sign in with the same Google account.
+2. Choose **Import from Google Search Console** → allow access → select `hostlester.com` → **Import**. This copies the verification and sitemap over.
+3. Done. Bing usually indexes within a few days.
+
+---
+
+## Part 8: AEO and GEO (AI and answer engines)
+
+- **AEO (Answer Engine Optimization):** being *the answer* in Google's featured snippets, "People also ask" and voice assistants.
+- **GEO (Generative Engine Optimization):** being *named* by ChatGPT, Gemini, Perplexity and Google AI Overviews when someone asks "who's a good wedding host in Tagaytay?"
+
+### What the site already does
+
+| Piece | What it's for |
+|---|---|
+| **FAQ section** on the home page (above the booking form) | Short, direct answers that Google and AI assistants quote. Also published as `FAQPage` structured data. Editable in the admin under **Website → FAQ**. |
+| **One consistent name: "Host Lester"** | Site, structured data, fact sheet and `llms.txt` all use it, with "Lester Events Host" and "Mark Lester S. Agellon" as also-known-as names. |
+| **Fact sheet** `hostlester.com/ai-info.html` | Plain facts: services, since 2014, service area, venues worked with, review stats, FAQ. |
+| **`hostlester.com/llms.txt`** | A summary written for AI crawlers. |
+| **Structured data** (`ProfessionalService`) | Name, alternate names, founding year, services, service area, social profiles. |
+| **AI crawlers allowed** | `robots.txt` doesn't block GPTBot, PerplexityBot, Google-Extended and similar crawlers. |
+
+### What makes AI assistants recommend someone
+
+AI answers are built from what *other* sites say, not only from his own site:
+
+1. **Lists and directories.** "Best wedding hosts in Tagaytay" articles, supplier directories, wedding blogs and expo pages are the sources AI quotes most. Get Host Lester listed or featured on as many as possible, with a link to hostlester.com.
+2. **Reviews:** Google reviews (Part 4) and Facebook reviews. AI tools summarise these.
+3. **The same name and facts everywhere:** "Host Lester", Tagaytay / Cavite / Batangas, wedding host & emcee. Use this on Facebook, Instagram, TikTok, Google Business Profile and directories.
+4. **Video with good titles.** Post reels on YouTube and Facebook with descriptive titles, e.g. "Host Lester | Wedding Host Tagaytay | Hillcreek Gardens Wedding Highlights".
+5. **Supplier mentions.** When a venue or coordinator posts a wedding, ask them to name and tag "Host Lester".
+
+### Keep the FAQ useful
+
+- Add a question whenever clients keep asking the same thing.
+- **Still to add once confirmed:**
+  - Languages he hosts in (English, Filipino/Tagalog, Taglish?)
+  - A starting rate ("packages start at ₱…"). Price questions are among the most searched, and a real number makes it far more likely AI tools quote him.
+  - How far ahead to book.
+  - What's included (program planning call, games, coordination with the coordinator).
+
+### Check AI visibility monthly
+
+Ask ChatGPT, Gemini and Perplexity:
+- "Who is Host Lester?"
+- "Recommend a wedding host in Tagaytay"
+- "Wedding emcee in Cavite"
+
+Note whether he's mentioned and which sources they cite. Those cited sites are the ones worth getting listed on.
+
+---
+
+## Part 9: How to reach #1 for keywords
+
+**Honest expectation:** no one can guarantee #1. Ranking depends on competition and on signals outside the website. This is the plan that gives him the best chance.
+
+### Target keywords and what drives each
+
+| Search | Realistic? | What gets him there |
+|---|---|---|
+| `host lester` | ✅ #1 within days to weeks of indexing | Done (name in title, domain, structured data) |
+| `mark lester agellon` | ✅ Fast | Done (structured data, fact sheet) |
+| `wedding host tagaytay` | ⏳ Weeks to months | Google Business Profile, Google reviews, venue and supplier links |
+| `wedding emcee cavite` / `emcee tagaytay` | ⏳ Weeks to months | Same as above, plus "emcee" in his GBP description and posts |
+| `debut host cavite`, `corporate emcee tagaytay` | ⏳ Months | Debut and corporate videos and photos, reviews that mention them |
+| `wedding host near me` | 📍 Map results only | Google Business Profile with reviews (this result type comes almost entirely from GBP) |
+
+### The ranking levers, in order of impact
+
+1. **Google Business Profile, verified and complete** (Part 3). This drives the map results, which appear above normal results for local searches.
+2. **Google reviews:** aim for 20+ to start, and ask clients to mention the venue and event type in the review ("wedding at Hillcreek Gardens").
+3. **Links from other sites** (Part 5): venues, coordinators, directories, wedding blogs.
+4. **Fresh content:** new videos, photos and GBP posts every month.
+5. **Click-through:** the search title and description are already written to make people click.
+
+### Possible next phase for the site (ask the developer)
+
+- **Separate service pages:** e.g. "Wedding host in Tagaytay", "Debut host", "Corporate emcee", each with real photos, videos and reviews from that event type. Pages that match a search closely rank better.
+- **Venue pages:** "Hosting at Hillcreek Gardens", with real photos from events there. People search venue + host.
+- These only help with real content behind them; thin copy-paste pages can hurt rankings.
+
+---
+
 ## Quick links
 
 | What | Link |
@@ -182,3 +269,6 @@ Google trusts a site more when other sites link to it.
 | Sitemap | <https://hostlester.com/sitemap.xml> |
 | GoDaddy DNS | GoDaddy → My Products → hostlester.com → DNS |
 | Check how Google sees a page | <https://search.google.com/test/rich-results> |
+| Bing Webmaster Tools | <https://www.bing.com/webmasters> |
+| AI fact sheet | <https://hostlester.com/ai-info.html> |
+| llms.txt | <https://hostlester.com/llms.txt> |

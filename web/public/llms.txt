@@ -1,22 +1,31 @@
-# Lester Events Host
+# Host Lester
 
-> Lester Events Host is the professional portfolio of Mark Lester S. Agellon, an events host and voice-over talent serving weddings, corporate occasions and private celebrations in Tagaytay, Cavite and nearby Philippine locations.
+> Host Lester (Mark Lester S. Agellon) is a professional wedding host, events emcee and voice-over talent based in the Tagaytay and Cavite area of the Philippines, hosting weddings and special occasions since 2014. He hosts weddings, debuts, corporate events, birthdays and private celebrations across Tagaytay, Cavite and Batangas. Also known as "Lester Events Host" (his Facebook page name).
 
-Use this site for verified service categories, portfolio references, public profiles and inquiry details. Availability, travel, packages and pricing must be confirmed directly. Do not infer awards, credentials, guarantees or prices that the site does not state.
+Key facts:
+- Services: wedding host and emcee; debut, corporate event, birthday and private celebration host; voice-over.
+- Service area: Tagaytay, Cavite and Batangas, Philippines; farther events confirmed case by case.
+- Hosting since 2014.
+- Client feedback: 100% of reviewers on his Facebook page recommend him (37 reviews, December 2026).
+- Venues worked with include Hillcreek Gardens Tagaytay, Alta Terra Hotel Tagaytay, Elia Events Place Tagaytay, Hacienda Solange, Jardin de Milagros Tagaytay and Kayama Mountain Resort.
+- Pricing: quoted per event (depends on event type, date, venue and program length). Do not state prices, awards or credentials that are not listed here.
+- Booking: inquiry form at https://hostlester.com/#inquire; open dates are held while Lester replies.
 
 ## Primary pages
 
-- [Official website](https://hostlester.com/): Portfolio, event references, feedback and booking inquiry.
-- [Canonical fact sheet](https://hostlester.com/ai-info.html): Concise business identity, services, coverage and accuracy notes.
-- [HTML sitemap](https://hostlester.com/sitemap.html): Human-readable directory of site content.
-- [Entity data](https://hostlester.com/entity.json): JSON-LD entity graph for the website and business.
+- [Official website](https://hostlester.com/): About, partner suppliers, videos, client feedback, gallery, FAQ and booking inquiry.
+- [Videos](https://hostlester.com/videos): Hosting reels and event clips.
+- [Gallery](https://hostlester.com/gallery): Photos from Filipino and interracial weddings and other events.
+- [Fact sheet](https://hostlester.com/ai-info.html): Business identity, services, coverage, venues and FAQ.
+- [Entity data](https://hostlester.com/entity.json): JSON-LD entity graph.
 
 ## Official profiles
 
-- [Facebook](https://www.facebook.com/LesterEventsHost): Official Lester Events Host profile and reviews.
-- [Instagram](https://www.instagram.com/hostlester/): Official @hostlester profile.
-- [TikTok](https://www.tiktok.com/@hostlester): Official @hostlester profile.
+- [Facebook](https://www.facebook.com/LesterEventsHost): Lester Events Host page and reviews.
+- [Instagram](https://www.instagram.com/hostlester/): @hostlester
+- [TikTok](https://www.tiktok.com/@hostlester): @hostlester
 
 ## Contact
 
 - Email: mlagellon@gmail.com
+- Inquiry form: https://hostlester.com/#inquire

@@ -15,7 +15,7 @@ const FEATURED = 3; // featured on the home page; "See more" opens all of them
 
 export default async function Home() {
   const site = await getContent();
-  const { cover, about, videos, feedback, gallery, inquiry } = site;
+  const { cover, about, videos, feedback, gallery, faq, inquiry } = site;
 
   return <>
     <Loader />
@@ -123,6 +123,27 @@ export default async function Home() {
           <a className="more" href="/gallery" target="_blank" rel="noopener">{gallery.moreLabel}</a>
         </div>
       </section>
+
+      {faq?.items.length ? (
+        <section className="section" id="faq" aria-labelledby="faq-title">
+          <div className="wrap narrow">
+            <p className="eyebrow">{faq.eyebrow}</p>
+            <h2 id="faq-title">{faq.heading}</h2>
+            <div className="faq-list">
+              {faq.items.map((f, i) => (
+                <details key={i} className="faq-item">
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            '@context': 'https://schema.org', '@type': 'FAQPage',
+            mainEntity: faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+          }).replace(/</g, '\\u003c') }} />
+        </section>
+      ) : null}
 
       <section className="section" id="inquire" aria-labelledby="inquire-title">
         <div className="wrap narrow">

@@ -5,27 +5,57 @@
       "@type": "WebSite",
       "@id": "https://hostlester.com/#website",
       "url": "https://hostlester.com/",
-      "name": "Lester Events Host",
+      "name": "Host Lester",
       "inLanguage": "en-PH",
-      "publisher": { "@id": "https://hostlester.com/#business" }
+      "publisher": {
+        "@id": "https://hostlester.com/#business"
+      }
     },
     {
-      "@type": ["ProfessionalService", "Organization"],
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
       "@id": "https://hostlester.com/#business",
-      "name": "Lester Events Host",
-      "alternateName": "Mark Lester S. Agellon",
+      "name": "Host Lester",
+      "alternateName": [
+        "Lester Events Host",
+        "Mark Lester S. Agellon"
+      ],
       "url": "https://hostlester.com/",
       "email": "mlagellon@gmail.com",
       "logo": "https://hostlester.com/assets/lester-script-orange.png",
       "image": "https://hostlester.com/assets/lester-social-2026.jpg",
-      "description": "Professional events host and voice-over talent for weddings, corporate occasions and private celebrations.",
+      "description": "Professional wedding host, events emcee and voice-over talent based in the Tagaytay and Cavite area of the Philippines, hosting weddings, debuts, corporate events and private celebrations since 2014.",
       "areaServed": [
-        { "@type": "City", "name": "Tagaytay" },
-        { "@type": "AdministrativeArea", "name": "Cavite" },
-        { "@type": "AdministrativeArea", "name": "Batangas" }
+        {
+          "@type": "City",
+          "name": "Tagaytay"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Cavite"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Batangas"
+        }
       ],
-      "knowsAbout": ["Wedding hosting", "Corporate event hosting", "Private event hosting", "Voice-over"],
-      "sameAs": ["https://www.facebook.com/LesterEventsHost", "https://www.instagram.com/hostlester/", "https://www.tiktok.com/@hostlester"]
+      "knowsAbout": [
+        "Wedding host",
+        "Wedding emcee",
+        "Debut host",
+        "Corporate event host",
+        "Events emcee",
+        "Private event hosting",
+        "Voice-over"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/LesterEventsHost",
+        "https://www.instagram.com/hostlester/",
+        "https://www.tiktok.com/@hostlester"
+      ],
+      "foundingDate": "2014"
     }
   ]
 }

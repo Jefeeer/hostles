@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useEffect, useState, useTransition, type ReactNode } from "react";
 import {
-  ArrowDown, ArrowUp, ExternalLink, Image as ImageIcon, Images, LayoutDashboard, Mail, MessageSquareQuote, Plus,
+  ArrowDown, ArrowUp, CircleHelp, ExternalLink, Image as ImageIcon, Images, LayoutDashboard, Mail, MessageSquareQuote, Plus,
   RotateCcw, SlidersHorizontal, Trash2, UserRound, Video, type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
@@ -406,6 +406,17 @@ const TABS: Tab[] = [
     <Group title="Gallery page">
       <Text label="Small label" path={["gallery", "pageEyebrow"]} />
       <Text label="Heading" path={["gallery", "pageHeading"]} />
+    </Group>
+  </> },
+  { name: "FAQ", icon: CircleHelp, desc: "Questions and answers above the booking form", anchor: "/#faq", count: (s) => s.faq?.items.length ?? 0, body: () => <>
+    <Group title="Questions" note="Shown as a list that opens on click, just above the booking form. Google and AI assistants read these answers, so keep them short, true and specific. Leave the list empty to hide the section.">
+      <List path={["faq", "items"]} label="question" blank={{ q: "", a: "" }} title={(f) => f.q || "New question"}>
+        {(b) => <><Text label="Question" path={[...b, "q"]} wide /><Text label="Answer" path={[...b, "a"]} multiline /></>}
+      </List>
+    </Group>
+    <Group title="Section">
+      <Text label="Small label" path={["faq", "eyebrow"]} />
+      <Text label="Heading" path={["faq", "heading"]} />
     </Group>
   </> },
   { name: "Inquiry form", icon: Mail, desc: "The booking form at the bottom of the page", anchor: "/#inquire", body: () => <>

@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: { canonical: '/' },
     icons: { icon: '/assets/favicon-32.png', apple: '/assets/apple-touch-icon.png' },
     openGraph: {
-      type: 'website', locale: 'en_PH', siteName: 'Lester Events Host', url: '/',
+      type: 'website', locale: 'en_PH', siteName: 'Host Lester', url: '/',
       title: 'Host Lester | Wedding Host & Emcee in Tagaytay, Cavite',
       description: 'Wedding host, emcee and voice-over for weddings, debuts, corporate events and private celebrations in Tagaytay, Cavite and Batangas.',
       images: [{ url: '/assets/lester-social-2026.jpg', width: 1200, height: 630, alt: 'Host Lester, events host and voice-over, in a black suit' }],
@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hostlester.com';
-  const structuredData = { '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': `${siteUrl}/#business`, name: 'Lester Events Host', alternateName: ['Host Lester', 'Mark Lester S. Agellon'], url: `${siteUrl}/`, logo: `${siteUrl}/assets/lester-script-orange.png`, image: `${siteUrl}/assets/lester-social-2026.jpg`, description: 'Professional wedding host, events emcee and voice-over talent for weddings, debuts, corporate events and private celebrations in Tagaytay, Cavite and Batangas.', email: 'mailto:mlagellon@gmail.com', areaServed: [{ '@type': 'City', name: 'Tagaytay' }, { '@type': 'AdministrativeArea', name: 'Cavite' }, { '@type': 'AdministrativeArea', name: 'Batangas' }], knowsAbout: ['Wedding host', 'Wedding emcee', 'Debut host', 'Corporate event host', 'Events emcee', 'Private event hosting', 'Voice-over'], sameAs: ['https://www.facebook.com/LesterEventsHost', 'https://www.instagram.com/hostlester/', 'https://www.tiktok.com/@hostlester'] };
+  const structuredData = { '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': `${siteUrl}/#business`, name: 'Host Lester', alternateName: ['Lester Events Host', 'Mark Lester S. Agellon'], foundingDate: '2014', url: `${siteUrl}/`, logo: `${siteUrl}/assets/lester-script-orange.png`, image: `${siteUrl}/assets/lester-social-2026.jpg`, description: 'Professional wedding host, events emcee and voice-over talent for weddings, debuts, corporate events and private celebrations in Tagaytay, Cavite and Batangas.', email: 'mailto:mlagellon@gmail.com', areaServed: [{ '@type': 'City', name: 'Tagaytay' }, { '@type': 'AdministrativeArea', name: 'Cavite' }, { '@type': 'AdministrativeArea', name: 'Batangas' }], knowsAbout: ['Wedding host', 'Wedding emcee', 'Debut host', 'Corporate event host', 'Events emcee', 'Private event hosting', 'Voice-over'], sameAs: ['https://www.facebook.com/LesterEventsHost', 'https://www.instagram.com/hostlester/', 'https://www.tiktok.com/@hostlester'] };
   return (
     <html lang="en" className={`${manrope.variable} ${anton.variable}`} suppressHydrationWarning>
       <head>
