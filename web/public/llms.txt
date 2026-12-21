@@ -6,10 +6,10 @@ Use this site for verified service categories, portfolio references, public prof
 
 ## Primary pages
 
-- [Official website](https://hostles.vercel.app/): Portfolio, event references, feedback and booking inquiry.
-- [Canonical fact sheet](https://hostles.vercel.app/ai-info.html): Concise business identity, services, coverage and accuracy notes.
-- [HTML sitemap](https://hostles.vercel.app/sitemap.html): Human-readable directory of site content.
-- [Entity data](https://hostles.vercel.app/entity.json): JSON-LD entity graph for the website and business.
+- [Official website](https://hostlester.com/): Portfolio, event references, feedback and booking inquiry.
+- [Canonical fact sheet](https://hostlester.com/ai-info.html): Concise business identity, services, coverage and accuracy notes.
+- [HTML sitemap](https://hostlester.com/sitemap.html): Human-readable directory of site content.
+- [Entity data](https://hostlester.com/entity.json): JSON-LD entity graph for the website and business.
 
 ## Official profiles
 

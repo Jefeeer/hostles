@@ -33,7 +33,7 @@ export type EmailSettings = { from: string; reply_to: string | null; notify_emai
 export const DEFAULT_EMAIL: EmailSettings = {
   from: "Host Lester <onboarding@resend.dev>",
   reply_to: null,
-  notify_email: "lester@example.com",
+  notify_email: "mlagellon@gmail.com",
   signature: "Lester\nEvents Host · Voice-over",
 };
 

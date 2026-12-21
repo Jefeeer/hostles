@@ -5,12 +5,18 @@ import type { Partner } from '@/lib/site';
 const SPEED = 0.5; // px per frame, ~30px/s
 const RESUME_MS = 1500; // wait after a swipe/drag before auto-scrolling again
 
-// Logo strip of two rows drifting in opposite directions; each row loops endlessly and can be swiped/dragged on its own.
-export default function PartnerMarquee({ partners, label }: { partners: Partner[]; label: string }) {
-  const rows = [partners.filter((_, i) => i % 2 === 0), partners.filter((_, i) => i % 2 === 1)].filter((r) => r.length);
+const MIN_ITEMS = 16; // a copy must be wider than the strip, or the loop runs into the scroll edge
+
+// One labelled logo strip per group, alternating direction; each row loops endlessly and can be swiped/dragged on its own.
+export default function PartnerMarquee({ rows, label }: { rows: [string, Partner[]][]; label: string }) {
   return (
     <div className="partner-rows" role="region" aria-label={label}>
-      {rows.map((r, i) => <Row key={i} partners={r} dir={i ? -1 : 1} />)}
+      {rows.map(([group, partners], i) => (
+        <div key={group} className="partner-group">
+          <p className="partner-group-label">{group}</p>
+          <Row partners={partners} dir={i % 2 ? -1 : 1} />
+        </div>
+      ))}
     </div>
   );
 }
@@ -72,12 +78,13 @@ function Row({ partners, dir }: { partners: Partner[]; dir: 1 | -1 }) {
     };
   }, [dir]);
 
+  const items = Array.from({ length: Math.ceil(MIN_ITEMS / partners.length) }, () => partners).flat();
   return (
     <div className="partner-track" ref={ref} tabIndex={0}>
       {[0, 1, 2].map((copy) => (
         <ul key={copy} className="partner-list" aria-hidden={copy > 0 || undefined}>
-          {partners.map((p, i) => (
-            <li key={i}>{p.logo ? <img src={p.logo} alt={copy ? '' : p.name} loading="lazy" draggable={false} /> : p.name}</li>
+          {items.map((p, i) => (
+            <li key={i} aria-hidden={i >= partners.length || undefined}>{p.logo ? <img src={p.logo} alt={copy || i >= partners.length ? '' : p.name} loading="lazy" draggable={false} /> : p.name}</li>
           ))}
         </ul>
       ))}

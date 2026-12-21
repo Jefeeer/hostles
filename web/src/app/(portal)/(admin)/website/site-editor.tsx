@@ -328,6 +328,7 @@ const TABS: Tab[] = [
       <Text label="Small label" path={["cover", "eyebrow"]} />
       <Text label="Name / title" path={["cover", "title"]} />
       <Text label="Tagline" path={["cover", "lead"]} wide />
+      <Text label="Facebook link text" path={["cover", "cta"]} hint="Orange link under the name; opens your Facebook page. Blank hides it." wide />
     </Group>
   </> },
   { name: "About", icon: UserRound, desc: "Your bio, photo and partner suppliers", anchor: "/#about", count: (s) => s.about.partners.length, body: () => <>
@@ -337,15 +338,15 @@ const TABS: Tab[] = [
       <Text label="Bio" path={["about", "body"]} multiline hint="Leave a blank line between paragraphs." />
       <Media label="Photo" path={["about", "photo"]} />
     </Group>
-    <Group title="Partner suppliers" note="Shown at the end of the About section as two rows that slide in opposite directions (every other partner goes to the second row). Visitors can swipe each row. The name shows when there is no logo.">
+    <Group title="Partner suppliers" note="Shown at the end of the About section, one sliding row per group (e.g. Top suppliers, Venues & coordinators, Others), in the order each group first appears in this list. Visitors can swipe each row. The name shows when there is no logo.">
       <Text label="Section label" path={["about", "partnersLabel"]} wide />
-      <List path={["about", "partners"]} label="partner" blank={{ name: "", logo: "" }} title={(p) => p.name} thumb={(p) => p.logo}>
-        {(b) => <><Text label="Name" path={[...b, "name"]} wide /><Media label="Logo (optional)" path={[...b, "logo"]} /></>}
+      <List path={["about", "partners"]} label="partner" blank={{ name: "", group: "", logo: "" }} title={(p) => `${p.group || "Others"} · ${p.name}`} thumb={(p) => p.logo}>
+        {(b) => <><Text label="Name" path={[...b, "name"]} /><Text label="Row" path={[...b, "group"]} hint="e.g. Venues & coordinators. Blank = Others" /><Media label="Logo (optional)" path={[...b, "logo"]} /></>}
       </List>
     </Group>
   </> },
   { name: "Videos", icon: Video, desc: "Featured videos and the videos page", anchor: "/#videos", count: (s) => s.videos.items.length, body: () => <>
-    <Group title="Videos" note="The first 4 are featured on the home page. All of them appear on the videos page.">
+    <Group title="Videos" note="The first 3 are featured on the home page. All of them appear on the videos page.">
       <List path={["videos", "items"]} label="video" blank={{ title: "", place: "", src: "", poster: "", facebook: "" }} title={(v) => v.title} thumb={(v) => v.poster || v.src}>
         {(b) => <>
           <Text label="Title" path={[...b, "title"]} />
@@ -384,6 +385,7 @@ const TABS: Tab[] = [
       <Text label="Highlight number" path={["feedback", "percent"]} />
       <Text label="Highlight text" path={["feedback", "statLabel"]} />
       <Text label="Facebook reviews link" path={["feedback", "url"]} wide />
+      <Text label="Button below the feedback" path={["feedback", "moreLabel"]} hint="Opens the Facebook reviews link. Blank hides it." wide />
     </Group>
   </> },
   { name: "Gallery", icon: Images, desc: "Photos by area and the gallery page", anchor: "/#gallery", count: (s) => s.gallery.items.length, body: () => <>

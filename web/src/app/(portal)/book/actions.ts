@@ -104,7 +104,7 @@ export async function submitInquiry(_prev: InquiryState, fd: FormData): Promise<
     hold_line: held && b.hold_expires_at ? ` and I'm holding the date for you until ${format(new Date(b.hold_expires_at), "MMMM d")}` : "",
   };
   const { notify_email } = await getEmailSettings(supabase);
-  await sendTemplateEmail(supabase, { key: "new_inquiry_admin", to: notify_email, bookingId: b.id, dedupeKey: `new_inquiry_admin:${b.id}`, fields, actor: "client" });
+  await sendTemplateEmail(supabase, { key: "new_inquiry_admin", to: notify_email, bookingId: b.id, dedupeKey: `new_inquiry_admin:${b.id}`, fields, actor: "client", replyTo: v.email });
   await sendTemplateEmail(supabase, { key: "inquiry_autoreply", to: v.email, bookingId: b.id, dedupeKey: `inquiry_autoreply:${b.id}`, fields, actor: "client" });
   return { ok: true, held };
 }

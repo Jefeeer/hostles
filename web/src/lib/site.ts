@@ -10,17 +10,17 @@ import DEFAULT_SITE from "./site-default.json";
 export type Video = { title: string; place: string; src: string; poster: string; facebook: string };
 export type Feedback = { name: string; event: string; photo: string; text: string };
 export type Photo = { area: string; src: string; alt: string };
-export type Partner = { name: string; logo: string };
+export type Partner = { name: string; logo: string; group?: string };
 
 export type Site = {
   meta: { title: string; description: string };
   logo: string;
   nav: { about: string; videos: string; feedback: string; gallery: string; inquiry: string };
   socials: { facebook: string; instagram: string; tiktok: string };
-  cover: { layout: "split" | "full"; photo: string; focus?: string; eyebrow: string; title: string; lead: string };
+  cover: { layout: "split" | "full"; photo: string; focus?: string; eyebrow: string; title: string; lead: string; cta?: string };
   about: { photo: string; eyebrow: string; heading: string; body: string; partnersLabel: string; partners: Partner[] };
   videos: { eyebrow: string; heading: string; facebookLabel: string; moreLabel: string; pageEyebrow: string; pageHeading: string; items: Video[] };
-  feedback: { eyebrow: string; heading: string; percent: string; statLabel: string; url: string; items: Feedback[] };
+  feedback: { eyebrow: string; heading: string; percent: string; statLabel: string; url: string; moreLabel?: string; items: Feedback[] };
   gallery: { eyebrow: string; heading: string; moreLabel: string; pageEyebrow: string; pageHeading: string; items: Photo[] };
   inquiry: { eyebrow: string; heading: string; email: string; eventTypes: string[]; submitLabel: string };
   footer: { copyright: string };
@@ -40,9 +40,12 @@ export const getContent = cache(async (): Promise<Site> => {
   }
 });
 
-// Gallery photos grouped by area, keeping first-seen order; the first photo is the area's featured one.
-export const groupByArea = (items: Photo[]) =>
-  [...items.reduce((m, p) => m.set(p.area, [...(m.get(p.area) ?? []), p]), new Map<string, Photo[]>())];
+// Items grouped by a label, keeping first-seen order (gallery areas, partner rows).
+export const groupBy = <T,>(items: T[], key: (t: T) => string) =>
+  [...items.reduce((m, t) => m.set(key(t), [...(m.get(key(t)) ?? []), t]), new Map<string, T[]>())];
+
+// Gallery photos by area; the first photo is the area's featured one.
+export const groupByArea = (items: Photo[]) => groupBy(items, (p) => p.area);
 
 // Minimal shape check for data coming from the admin form: same top-level sections and list fields as the defaults.
 export function isValidSite(value: unknown): value is Site {

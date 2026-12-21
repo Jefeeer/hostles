@@ -72,6 +72,7 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 .menu-links a{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
 .menu-links a:hover{color:var(--accent)}
 .menu .socials{display:none}
+@media (min-width:761px){.menu{position:absolute;left:50%;transform:translateX(-50%)}} /* desktop: links centred in the bar */
 @media (max-width:760px){
   .burger{display:flex}
   .menu{position:fixed;inset:0;z-index:1;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:80px var(--gutter) 40px;text-align:center}
@@ -93,11 +94,16 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 .lead{font-size:16px;color:var(--muted);max-width:30ch;margin-top:20px}
 .cover--split{grid-template-columns:1fr 1fr}
 .cover--full{height:max(560px,calc(100svh - var(--header)))}
-.cover--full{background:#000}
+/* Angular charcoal slabs with orange rim light on the left; the photo fades into them */
+.cover--full{background:#0b0b0c}
+.cover-panels{position:absolute;inset:0 auto 0 0;width:62%;height:100%}
+.cover-box{width:fit-content;background:#000;padding:22px 32px 26px;margin-left:calc(var(--gutter) * -.5)}
+.cover-box .eyebrow{margin-bottom:10px}
+.cover-cta{margin-top:22px;width:fit-content;color:var(--accent);font-size:clamp(15px,1.5vw,19px);font-weight:600;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+.cover-cta:hover{text-decoration:underline;text-underline-offset:4px}
 .cover--full h1{font-size:clamp(52px,7vw,104px)}
-.cover--full .cover-photo{position:absolute;inset:0 0 0 auto;width:64%;filter:brightness(.8)}
-/* Darken the text side so the words stay readable over any photo */
-.cover--full .cover-text{--ink:#fff;--muted:rgba(255,255,255,.75);color:var(--ink);position:relative;background:linear-gradient(90deg,#000 0%,#000 36%,rgba(0,0,0,.55) 52%,rgba(0,0,0,.15) 72%,transparent)}
+.cover--full .cover-photo{position:absolute;inset:0 0 0 auto;width:56%;filter:brightness(.85);-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}
+.cover--full .cover-text{--ink:#fff;--muted:rgba(255,255,255,.75);color:var(--ink);position:relative}
 @media (max-width:760px){
   .cover--split{grid-template-columns:1fr;grid-template-rows:56svh auto;height:auto}
   .cover--split .cover-text{padding-top:32px}
@@ -105,7 +111,9 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
   /* Phone: fill the screen; title sits at knee height, over a soft dark fade */
   .cover--full{height:calc(100svh - var(--header));min-height:520px}
   /* ponytail: 36% centres Lester in the current cover photo (he sits left of centre); revisit if the photo changes. !important beats the inline focus style */
-  .cover--full .cover-photo{width:100%;object-position:36% 20% !important}
+  .cover--full .cover-photo{width:100%;object-position:36% 20% !important;-webkit-mask-image:none;mask-image:none}
+  .cover-panels{display:none}
+  .cover-box{background:none;padding:0;margin-left:0}
   .cover--full .cover-text{justify-content:flex-end;padding-bottom:26svh;background:linear-gradient(rgba(0,0,0,.35),transparent 18%,transparent 45%,rgba(0,0,0,.7) 72%,rgba(0,0,0,.8))}
   .cover--full h1{font-size:clamp(32px,9.5vw,44px)}
 }
@@ -113,10 +121,16 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 /* Sections */
 .section{padding:clamp(56px,8vw,104px) 0;border-top:1px solid var(--line)}
 .section--alt{background:var(--alt)}
+/* Grey abstract backdrops, alternating silky waves and angled panels (after .section--alt, whose shorthand would reset them) */
+#about,#feedback,#inquire{background-image:url(/assets/bg/wave.svg)}
+#videos,#gallery,.page{background-image:url(/assets/bg/geo.svg)}
+#about,#videos,#feedback,#gallery,#inquire,.page{background-repeat:no-repeat;background-size:100% 100%}
 .page{padding-top:48px;border-top:0}
 .page h1{font-size:clamp(36px,5vw,56px);margin-bottom:32px}
 .more{display:inline-flex;margin-top:32px;padding:12px 24px;border:1px solid var(--ink);border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:.2s}
 .more:hover{background:var(--accent);border-color:var(--accent);color:#000}
+.more-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:32px}
+.more-row .more{margin-top:0}
 
 /* 2. About */
 .about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -125,7 +139,8 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 .about p:not(.eyebrow){max-width:52ch;color:var(--muted)}
 .about p:not(.eyebrow)+p{margin-top:.9em}
 .partners{margin-top:clamp(48px,6vw,80px);padding-top:32px;border-top:1px solid var(--line)}
-.partner-rows{display:grid;gap:14px}
+.partner-rows{display:grid;gap:28px}
+.partner-group-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
 .partner-track{position:relative;display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;cursor:grab;touch-action:pan-x pan-y;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .partner-track::-webkit-scrollbar{display:none}
 .partner-track.dragging{cursor:grabbing;user-select:none}
@@ -204,7 +219,7 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 form{display:grid;gap:18px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 label{display:grid;gap:8px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-input,select,textarea{font:15px var(--font);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:6px;padding:12px 14px;width:100%;letter-spacing:normal;text-transform:none}
+input,select,textarea{font:15px var(--font);color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 14px;width:100%;letter-spacing:normal;text-transform:none}
 select option{background:var(--bg)}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
 .btn{justify-self:start;background:var(--accent);color:#000;border:0;border-radius:999px;padding:14px 32px;font:700 12px var(--font);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:.2s}

@@ -8,7 +8,7 @@ const anton = localFont({ src: '../fonts/anton.woff2', variable: '--font-anton' 
 
 export async function generateMetadata(): Promise<Metadata> {
   const { meta } = await getContent();
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hostles.vercel.app';
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hostlester.com';
   return {
     metadataBase: new URL(siteUrl),
     title: meta.title,
@@ -27,7 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hostles.vercel.app';
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hostlester.com';
   const structuredData = { '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': `${siteUrl}/#business`, name: 'Lester Events Host', alternateName: 'Mark Lester S. Agellon', url: `${siteUrl}/`, image: `${siteUrl}/assets/lester-social-2026.jpg`, description: 'Professional events host and voice-over talent for weddings, corporate occasions and private celebrations.', email: 'mailto:mlagellon@gmail.com', areaServed: [{ '@type': 'City', name: 'Tagaytay' }, { '@type': 'AdministrativeArea', name: 'Cavite' }, { '@type': 'AdministrativeArea', name: 'Batangas' }], knowsAbout: ['Wedding hosting', 'Corporate event hosting', 'Private event hosting', 'Voice-over'], sameAs: ['https://www.facebook.com/LesterEventsHost', 'https://www.instagram.com/hostlester/', 'https://www.tiktok.com/@hostlester'] };
   return (
     <html lang="en" className={`${manrope.variable} ${anton.variable}`} suppressHydrationWarning>

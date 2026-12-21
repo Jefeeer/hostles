@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <!-- Silky grey ribbons, strongest at the sides and faded behind the centred content -->
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#dcdde0"/><stop offset="1" stop-color="#b9bbbf"/>
+    </linearGradient>
+    <linearGradient id="silk2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4c6ca"/><stop offset="1" stop-color="#f6f6f7"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".2" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset=".8" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/>
+    </linearGradient>
+    <mask id="m"><rect width="1600" height="900" fill="url(#fade)"/></mask>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <g mask="url(#m)">
+    <path d="M0 560 C 320 420 520 760 820 600 S 1320 300 1600 440 L1600 600 C 1320 470 1120 800 820 740 S 300 560 0 700 Z" fill="#000" opacity=".06" filter="url(#soft)"/>
+    <path d="M0 520 C 320 380 520 720 820 560 S 1320 260 1600 400 L1600 540 C 1320 430 1120 760 820 690 S 300 520 0 650 Z" fill="url(#silk)"/>
+    <path d="M0 470 C 300 360 560 640 860 520 S 1340 240 1600 330 L1600 400 C 1320 290 1100 600 840 590 S 320 420 0 540 Z" fill="url(#silk2)" opacity=".85"/>
+    <path d="M0 640 C 340 520 560 820 860 700 S 1360 460 1600 560" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+    <path d="M0 455 C 300 350 560 620 860 505 S 1340 230 1600 320" fill="none" stroke="#a9abaf" stroke-width="1.2" opacity=".5"/>
+  </g>
+</svg>

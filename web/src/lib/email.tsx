@@ -54,6 +54,8 @@ type SendArgs = {
   actor?: "admin" | "system" | "client" | "cron";
   /** Mint a fresh client-portal link as {{portal_url}} (only if the email actually goes out). */
   portal?: { bookingId: string; eventDate: string };
+  /** Overrides the settings reply-to, e.g. the client's address on an inquiry alert. */
+  replyTo?: string;
 };
 
 export type SendResult = { status: "sent" | "simulated" | "failed" | "skipped" | "duplicate"; reason?: string };
@@ -95,7 +97,7 @@ export async function sendTemplateEmail(supabase: SupabaseClient, a: SendArgs): 
     await supabase.from("email_outbox").update({ status: "simulated" }).eq("id", row?.id);
   } else {
     const res = await new Resend(process.env.RESEND_API_KEY).emails.send({
-      from: settings.from, to: a.to, subject, html, text, replyTo: settings.reply_to ?? undefined,
+      from: settings.from, to: a.to, subject, html, text, replyTo: a.replyTo ?? settings.reply_to ?? undefined,
     });
     result = res.error ? { status: "failed", reason: res.error.message } : { status: "sent" };
     await supabase.from("email_outbox")

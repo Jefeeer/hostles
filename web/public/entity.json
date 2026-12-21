@@ -3,21 +3,21 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://hostles.vercel.app/#website",
-      "url": "https://hostles.vercel.app/",
+      "@id": "https://hostlester.com/#website",
+      "url": "https://hostlester.com/",
       "name": "Lester Events Host",
       "inLanguage": "en-PH",
-      "publisher": { "@id": "https://hostles.vercel.app/#business" }
+      "publisher": { "@id": "https://hostlester.com/#business" }
     },
     {
       "@type": ["ProfessionalService", "Organization"],
-      "@id": "https://hostles.vercel.app/#business",
+      "@id": "https://hostlester.com/#business",
       "name": "Lester Events Host",
       "alternateName": "Mark Lester S. Agellon",
-      "url": "https://hostles.vercel.app/",
+      "url": "https://hostlester.com/",
       "email": "mlagellon@gmail.com",
-      "logo": "https://hostles.vercel.app/assets/lester-script-orange.png",
-      "image": "https://hostles.vercel.app/assets/lester-social-2026.jpg",
+      "logo": "https://hostlester.com/assets/lester-script-orange.png",
+      "image": "https://hostlester.com/assets/lester-social-2026.jpg",
       "description": "Professional events host and voice-over talent for weddings, corporate occasions and private celebrations.",
       "areaServed": [
         { "@type": "City", "name": "Tagaytay" },
