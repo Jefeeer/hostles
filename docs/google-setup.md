@@ -190,6 +190,10 @@ Google trusts a site more when other sites link to it.
 2. Choose **Import from Google Search Console** → allow access → select `hostlester.com` → **Import**. This copies the verification and sitemap over.
 3. Done. Bing usually indexes within a few days.
 
+**IndexNow** (set up 22 Dec 2026): the site has a key file at `https://hostlester.com/3c93f791e83677c8affdba527268d50d.txt`, which tells Bing the site's update pings are genuine. Don't delete it. Bing, Yandex and others accept these pings. After big content changes, Bing → **URL Submission**, or ask the developer to re-ping IndexNow.
+
+"Discovered but not crawled" or "Not discovered" in Bing's URL Inspection during the first days is normal. Click **Request indexing** once per page, then wait.
+
 ---
 
 ## Part 8: AEO and GEO (AI and answer engines)
