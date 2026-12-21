@@ -349,16 +349,6 @@
     "pageHeading": "All photos",
     "items": [
       {
-        "area": "Filipino Weddings",
-        "src": "/assets/allen-khrishia.jpg",
-        "alt": "Allen and Khrishia walking through a garden at Chateau Trouvaille"
-      },
-      {
-        "area": "Filipino Weddings",
-        "src": "/assets/erick-shayne.jpg",
-        "alt": "Erick and Shayne on a wrought-iron staircase at Antigo de la Cumbre"
-      },
-      {
         "area": "Interracial Wedding",
         "src": "/assets/wedding-walk.jpg",
         "alt": "Bride and groom walking hand in hand down a tree-lined road"
@@ -367,6 +357,16 @@
         "area": "Interracial Wedding",
         "src": "/assets/wedding-staircase.jpg",
         "alt": "Bride and groom coming down an ornate wrought-iron staircase"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/allen-khrishia.jpg",
+        "alt": "Allen and Khrishia walking through a garden at Chateau Trouvaille"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/erick-shayne.jpg",
+        "alt": "Erick and Shayne on a wrought-iron staircase at Antigo de la Cumbre"
       },
       {
         "area": "Beyond Weddings",
