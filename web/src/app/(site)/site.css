@@ -228,3 +228,14 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
 
 .footer{border-top:1px solid var(--line);padding:40px var(--gutter);display:flex;flex-direction:column;align-items:center;gap:16px;font-size:12px;color:var(--muted);text-align:center}
 .footer .socials{justify-content:center}
+
+/* Scroll reveal: blocks fade and rise as they enter the screen. Pure CSS scroll-driven animation
+   (no JS, opacity + translate only, so it runs off the main thread). Browsers without support, and
+   visitors who prefer reduced motion, simply see the content as is. The range is a fixed 200px of
+   entry, so tall blocks are fully visible right away and nothing on screen at load stays faded. */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .section .wrap > :not(.video-grid),.video-grid > *{animation:reveal linear both;animation-timeline:view();animation-range:entry 0% entry 200px}
+  }
+}
+@keyframes reveal{from{opacity:0;translate:0 32px}to{opacity:1;translate:none}}
