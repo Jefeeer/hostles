@@ -16,6 +16,9 @@ Last updated: 22 December 2026
 | Google Search Console (domain property) | ✅ Verified |
 | Sitemap `https://hostlester.com/sitemap.xml` | ✅ Submitted: Success, 5 pages |
 | Indexing requested for `/`, `/videos`, `/gallery` | ✅ Requested; Google takes days to ~2 weeks |
+| Bing Webmaster Tools (feeds ChatGPT and Copilot) | ✅ Verified 22 Dec 2026 |
+| Website emails (Resend) | ✅ Sending from inquiry@hostlester.com |
+| inquiry@hostlester.com forwarding (ImprovMX) | ✅ DNS live; ⏳ first test email |
 | Google Business Profile | ⏳ In progress |
 | Google reviews | ⏳ Not started |
 
@@ -41,6 +44,13 @@ GoDaddy → **My Products → hostlester.com → DNS → DNS Records**:
 |---|---|---|
 | A | `@` | `216.198.79.1` |
 | CNAME | `www` | `hostlester.com.` (or `24666c8d147429c1.vercel-dns-017.com`) |
+| MX | `@` | `mx1.improvmx.com` (priority 10): inquiry@ forwarding, see Part 10 |
+| MX | `@` | `mx2.improvmx.com` (priority 20) |
+| TXT | `@` | `v=spf1 include:spf.improvmx.com ~all` |
+| TXT | `@` | `google-site-verification=…` (Search Console) |
+| TXT | `resend._domainkey` | Resend signing key (website emails) |
+| MX / TXT | `send` | Resend sending records (website emails) |
+| TXT | `_dmarc` | GoDaddy default email security policy |
 
 - **Don't** touch the NS, SOA or `_domainconnect` records.
 - **Don't** turn on GoDaddy *Website Builder*, *Forwarding* or *Airo* for this domain. They replace the A record and the site goes down.
@@ -259,6 +269,66 @@ Note whether he's mentioned and which sources they cite. Those cited sites are t
 
 ---
 
+## Part 10: Email (inquiry@hostlester.com)
+
+### How it works
+
+| What | How |
+|---|---|
+| **Website emails** (new-inquiry alert to Lester, automatic reply to the client) | Sent by **Resend** from `Host Lester <inquiry@hostlester.com>`. The key is `RESEND_API_KEY` in Vercel (Production). |
+| **Mail sent *to* inquiry@hostlester.com** | **ImprovMX** (free) forwards it to `mlagellon@gmail.com`. hostlester.com has no mailbox of its own. |
+| **Client replies to website emails** | Go to `mlagellon@gmail.com`. Can switch to `inquiry@hostlester.com` once forwarding is confirmed. |
+| **Where alerts go** | Admin → Settings → Email (`notify_email` = `mlagellon@gmail.com`). |
+
+Accounts: **Resend** (resend.com, domain hostlester.com, Tokyo region) and **ImprovMX** (improvmx.com, alias `inquiry` → `mlagellon@gmail.com`). Both are under Jeff's login, not Lester's.
+
+### Test forwarding
+
+1. From any email **other than** mlagellon@gmail.com, send anything to `inquiry@hostlester.com`.
+2. Lester checks mlagellon@gmail.com, including **Spam** and the **Promotions/Updates** tabs.
+3. ImprovMX → **Logs** shows whether it was received and forwarded.
+
+### Gmail label for inquiry@ (Lester does this; needs his Google account)
+
+Must be done **on a computer**: the Gmail phone app can't create filters. The label then shows on his phone too.
+
+1. Open **gmail.com** on a computer, signed in as mlagellon@gmail.com.
+2. In the search bar at the top, click the **sliders icon** on the right ("Show search options").
+3. **To:** `inquiry@hostlester.com`
+4. Click **Create filter**.
+5. Tick **Apply the label** → **Choose label…** → **New label…** → name it `inquiry@hostlester.com` → **Create**.
+6. Tick **Also apply filter to matching conversations**.
+7. Click **Create filter**.
+8. Optional: sidebar → hover over the label → **⋮** → **Label color** → orange.
+
+> **Taglish (pang-forward kay Lester):**
+> 1. Buksan ang **gmail.com** sa computer (hindi sa phone app).
+> 2. Sa search bar sa taas, i-click yung **icon sa kanan (sliders)**.
+> 3. Sa **To**, ilagay: `inquiry@hostlester.com`
+> 4. Click **Create filter**.
+> 5. I-check ang **Apply the label** → **Choose label** → **New label** → pangalan: `inquiry@hostlester.com` → **Create**.
+> 6. I-check din ang **Also apply filter to matching conversations**.
+> 7. Click **Create filter**. Makikita mo na sa gilid under **Labels**.
+
+### Reply *as* inquiry@hostlester.com from Gmail (optional, Lester does this)
+
+Without this, his replies show his personal Gmail address. First create a **separate** Resend API key for him: Resend → **API Keys → Create**, name `lester-gmail`, **Sending access**, domain hostlester.com. Send it to him privately. Being separate, it can be revoked without breaking the website.
+
+1. Gmail on a computer → ⚙ **Settings → See all settings → Accounts and Import**.
+2. **Send mail as → Add another email address**.
+3. Name: `Host Lester`, Email: `inquiry@hostlester.com`, **untick** "Treat as an alias" → **Next step**.
+4. SMTP Server: `smtp.resend.com`, Port: `465`, Username: `resend`, Password: the `lester-gmail` key, **Secured connection using SSL** → **Add account**.
+5. Gmail sends a confirmation email to inquiry@hostlester.com, which forwards to his inbox. Click the link in it.
+6. Optional: in the same settings, choose **"Reply from the same address the message was sent to"**, so replies to inquiry@ emails automatically go out as inquiry@.
+
+### If something stops working
+
+- **No inquiry alerts:** Vercel still has `RESEND_API_KEY`? Resend → Logs shows each send and any error. The admin **Outbox** shows `sent` vs `failed`/`simulated`.
+- **Mail to inquiry@ not arriving:** ImprovMX → Logs, and check the two MX records and the SPF TXT in GoDaddy (Part 1).
+- **Never** turn on GoDaddy email products (Microsoft 365, Professional Email, forwarding) for this domain: they replace the MX records and break forwarding.
+
+---
+
 ## Quick links
 
 | What | Link |
@@ -272,3 +342,5 @@ Note whether he's mentioned and which sources they cite. Those cited sites are t
 | Bing Webmaster Tools | <https://www.bing.com/webmasters> |
 | AI fact sheet | <https://hostlester.com/ai-info.html> |
 | llms.txt | <https://hostlester.com/llms.txt> |
+| Resend (website emails) | <https://resend.com/domains> |
+| ImprovMX (inquiry@ forwarding) | <https://app.improvmx.com> |
