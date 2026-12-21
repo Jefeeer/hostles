@@ -5,7 +5,8 @@ import { NextResponse, type NextRequest } from "next/server";
 // public inquiry page; cron checks its own secret. Trailing slashes matter: "/c" would match "/clients".
 // The public website: "/" (matched exactly below), its pages, uploaded media and the SEO files in public/.
 const PUBLIC_PATHS = ["/login", "/auth", "/c/", "/p/", "/book", "/api/cron/", "/videos", "/gallery", "/site-media/", "/assets/",
-  "/robots.txt", "/sitemap.xml", "/sitemap.html", "/llms.txt", "/entity.json", "/ai-info.html"];
+  "/robots.txt", "/sitemap.xml", "/sitemap.html", "/llms.txt", "/entity.json", "/ai-info.html",
+  "/3c93f791e83677c8affdba527268d50d.txt"]; // IndexNow key (Bing)
 
 export async function updateSession(request: NextRequest) {
   let response = NextResponse.next({ request });
