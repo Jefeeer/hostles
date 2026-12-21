@@ -20,6 +20,7 @@
       "name": "Host Lester",
       "alternateName": [
         "Lester Events Host",
+        "Mark Lester Servida Agellon",
         "Mark Lester S. Agellon"
       ],
       "url": "https://hostlester.com/",
@@ -31,6 +32,10 @@
         {
           "@type": "City",
           "name": "Tagaytay"
+        },
+        {
+          "@type": "City",
+          "name": "Dasmariñas"
         },
         {
           "@type": "AdministrativeArea",
