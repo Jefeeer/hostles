@@ -18,7 +18,7 @@ Last updated: 22 December 2026
 | Indexing requested for `/`, `/videos`, `/gallery` | ✅ Requested; Google takes days to ~2 weeks |
 | Bing Webmaster Tools (feeds ChatGPT and Copilot) | ✅ Verified 22 Dec 2026 |
 | Website emails (Resend) | ✅ Sending from inquiry@hostlester.com |
-| inquiry@hostlester.com forwarding (ImprovMX) | ✅ DNS live; ⏳ first test email |
+| inquiry@hostlester.com forwarding (ImprovMX) | ✅ Working (tested 22 Dec 2026) |
 | Google Business Profile | ⏳ In progress |
 | Google reviews | ⏳ Not started |
 
@@ -281,7 +281,7 @@ Note whether he's mentioned and which sources they cite. Those cited sites are t
 |---|---|
 | **Website emails** (new-inquiry alert to Lester, automatic reply to the client) | Sent by **Resend** from `Host Lester <inquiry@hostlester.com>`. The key is `RESEND_API_KEY` in Vercel (Production). |
 | **Mail sent *to* inquiry@hostlester.com** | **ImprovMX** (free) forwards it to `mlagellon@gmail.com`. hostlester.com has no mailbox of its own. |
-| **Client replies to website emails** | Go to `mlagellon@gmail.com`. Can switch to `inquiry@hostlester.com` once forwarding is confirmed. |
+| **Client replies to website emails** | Go to `inquiry@hostlester.com`, which forwards to `mlagellon@gmail.com`. |
 | **Where alerts go** | Admin → Settings → Email (`notify_email` = `mlagellon@gmail.com`). |
 
 Accounts: **Resend** (resend.com, domain hostlester.com, Tokyo region) and **ImprovMX** (improvmx.com, alias `inquiry` → `mlagellon@gmail.com`). Both are under Jeff's login, not Lester's.
