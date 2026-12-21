@@ -69,10 +69,10 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 
 .menu{display:flex}
 .menu-links{display:flex;gap:32px}
-.menu-links a{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.menu-links a{white-space:nowrap;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
 .menu-links a:hover{color:var(--accent)}
 .menu .socials{display:none}
-@media (min-width:761px){.menu{position:absolute;left:50%;transform:translateX(-50%)}} /* desktop: links centred in the bar */
+@media (min-width:1024px){.menu{position:absolute;left:50%;transform:translateX(-50%)}} /* desktop: links centred in the bar */
 @media (max-width:760px){
   .burger{display:flex}
   .menu{position:fixed;inset:0;z-index:1;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:80px var(--gutter) 40px;text-align:center}
@@ -140,6 +140,7 @@ h2{font-size:clamp(26px,4vw,48px);margin-bottom:clamp(20px,3vw,32px)}
 .about p:not(.eyebrow)+p{margin-top:.9em}
 .partners{margin-top:clamp(48px,6vw,80px);padding-top:32px;border-top:1px solid var(--line)}
 .partner-rows{display:grid;gap:28px}
+.partner-group{min-width:0} /* grid items default to their content width; without this a row stretches the page sideways */
 .partner-group-label{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
 .partner-track{position:relative;display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;cursor:grab;touch-action:pan-x pan-y;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .partner-track::-webkit-scrollbar{display:none}

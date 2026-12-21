@@ -54,7 +54,7 @@ export default async function Home() {
             </g>
           </svg>
         )}
-        <img className="cover-photo" src={cover.photo} alt="" fetchPriority="high" style={{ objectPosition: cover.focus || "center 20%" }} />
+        <img className="cover-photo" src={cover.photo} alt={`${cover.title}, wedding and events host, in a black suit`} fetchPriority="high" style={{ objectPosition: cover.focus || "center 20%" }} />
         <div className="cover-text">
           <div className="cover-box">
             {cover.eyebrow && <p className="eyebrow">{cover.eyebrow}</p>}

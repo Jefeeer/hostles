@@ -7,7 +7,11 @@ export const revalidate = 3600; // see page.tsx
 
 export async function generateMetadata(): Promise<Metadata> {
   const site = await getContent();
-  return { title: `${site.gallery.pageHeading} — ${site.meta.title}` };
+  return {
+    title: `${site.gallery.pageHeading} — ${site.cover.title}, wedding host & emcee`,
+    description: `Photos of ${site.cover.title} hosting Filipino and interracial weddings, debuts and corporate events in Tagaytay, Cavite and beyond.`,
+    alternates: { canonical: '/gallery' },
+  };
 }
 
 export default async function GalleryPage() {
