@@ -26,7 +26,7 @@ export default async function WeddingHostPage() {
     areaServed: ['Tagaytay', 'Cavite', 'Batangas'].map((name) => ({ '@type': 'Place', name })),
   };
 
-  return <>
+  return <div>
     <SiteHeader site={site} />
     <main className="section page">
       <div className="wrap narrow prose">
@@ -69,5 +69,5 @@ export default async function WeddingHostPage() {
       </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
     </main>
-  </>;
+  </div>;
 }

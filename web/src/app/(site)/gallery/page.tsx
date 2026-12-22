@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function GalleryPage() {
   const site = await getContent();
   const { gallery } = site;
-  return <>
+  return <div>
     <SiteHeader site={site} />
     <main className="section page">
       <div className="wrap">
@@ -26,5 +26,5 @@ export default async function GalleryPage() {
         <GalleryFilter areas={groupByArea(gallery.items)} />
       </div>
     </main>
-  </>;
+  </div>;
 }

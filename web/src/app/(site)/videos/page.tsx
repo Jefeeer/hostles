@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function VideosPage() {
   const site = await getContent();
   const { videos } = site;
-  return <>
+  return <div>
     <SiteHeader site={site} />
     <main className="section page">
       <div className="wrap">
@@ -26,5 +26,5 @@ export default async function VideosPage() {
         <div className="video-grid">{videos.items.map((v, i) => <VideoCard key={i} v={v} facebookLabel={videos.facebookLabel} />)}</div>
       </div>
     </main>
-  </>;
+  </div>;
 }

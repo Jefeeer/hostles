@@ -8,7 +8,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { gallery, cover } = await getContent();
   const abs = (src: string) => new URL(src, siteUrl).href.replace(/&/g, '&amp;'); // Next doesn't escape image URLs
   return [
-    { url: `${siteUrl}/`, images: [abs(cover.photo)] },
+    { url: `${siteUrl}/`, images: [abs('/assets/lester-square.jpg'), abs(cover.photo)] },
     { url: `${siteUrl}/wedding-host-tagaytay` },
     { url: `${siteUrl}/videos` },
     { url: `${siteUrl}/gallery`, images: gallery.items.map((p) => abs(p.src)) },

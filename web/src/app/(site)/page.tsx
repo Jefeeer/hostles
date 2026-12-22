@@ -17,7 +17,8 @@ export default async function Home() {
   const site = await getContent();
   const { cover, about, videos, feedback, gallery, faq, inquiry } = site;
 
-  return <>
+  // One root element, not a fragment: Next scrolls to a fragment's last piece on navigation, so the logo landed at the bottom.
+  return <div>
     <Loader />
     <a className="skip-link" href="#main">Skip to content</a>
     <SiteHeader site={site} home />
@@ -159,5 +160,5 @@ export default async function Home() {
       <Socials socials={site.socials} />
       <p>&copy; {new Date().getFullYear()} {site.footer.copyright}</p>
     </footer>
-  </>;
+  </div>;
 }
