@@ -8,7 +8,7 @@ export const revalidate = 3600; // see page.tsx
 export async function generateMetadata(): Promise<Metadata> {
   const site = await getContent();
   return {
-    title: `${site.videos.pageHeading} — ${site.cover.title}, wedding host & emcee`,
+    title: `Wedding Host & Emcee Videos | ${site.cover.title}`,
     description: `Watch ${site.cover.title} hosting weddings, debuts and corporate events: video reels and highlights from Tagaytay, Cavite and beyond.`,
     alternates: { canonical: '/videos' },
   };

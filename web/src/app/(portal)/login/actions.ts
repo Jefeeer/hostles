@@ -13,9 +13,9 @@ export async function signIn(formData: FormData) {
   });
   if (error) redirect("/login?error=invalid");
 
-  // Only allow same-site relative redirects.
+  // Only allow same-site relative redirects. Browsers read "/\\evil.com" and "/<tab>/evil.com" as "//evil.com".
   const next = String(formData.get("next") ?? "/dashboard");
-  redirect(next.startsWith("/") && !next.startsWith("//") ? next : "/dashboard");
+  redirect(/^\/(?!\/)[^\\\x00-\x1f]*$/.test(next) ? next : "/dashboard");
 }
 
 export async function signOut() {

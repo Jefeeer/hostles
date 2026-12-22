@@ -14,6 +14,8 @@ import { createServiceClient } from "@/lib/supabase/server";
 import { EVENT_TYPES, type EventType } from "@/lib/types";
 
 const opt = z.string().trim().max(200).optional().transform((v) => v || null);
+// Names go into the auto-reply, which is sent to whatever address was typed: no links, or the form could mail out phishing.
+const noLink = (v: string | null) => !v || !/:\/\/|www\.|\.(com|net|org|info|io|xyz|ph|shop|site|online|top|ru|cn)\b|[\r\n]/i.test(v);
 
 // The website form sends Lester's own labels ("Corporate event", "Voice-over"...); map them onto booking types.
 const EVENT_WORDS: [RegExp, EventType][] = [[/wedding/i, "wedding"], [/debut/i, "debut"], [/birthday/i, "birthday"], [/corporate/i, "corporate"], [/voice|vo\b/i, "vo_project"]];
@@ -21,9 +23,9 @@ const toEventType = (v: unknown) =>
   (EVENT_TYPES as readonly unknown[]).includes(v) ? v : EVENT_WORDS.find(([re]) => re.test(String(v ?? "")))?.[1] ?? "other";
 
 const schema = z.object({
-  full_name: z.string().trim().min(2, "Please enter your name").max(120),
-  partner_name: opt,
-  email: z.email("Please enter a valid email").max(160),
+  full_name: z.string().trim().min(2, "Please enter your name").max(120).refine(noLink, "Please enter just your name"),
+  partner_name: opt.refine(noLink, "Please enter just your partner's name"),
+  email: z.email("Please enter a valid email").max(160).toLowerCase(),
   // Optional: the website's short form doesn't ask for it; /book still does.
   phone: z.string().trim().max(40).optional().transform((v) => v || null)
     .refine((v) => !v || v.length >= 7, "Please enter your mobile number"),
@@ -52,9 +54,15 @@ export async function submitInquiry(_prev: InquiryState, fd: FormData): Promise<
 
   const supabase = await createServiceClient();
 
-  // Flood guard: cap public inquiries per hour across the whole site.
-  const { data: recent } = await supabase.from("activity_log").select("id").eq("action", "booking.public_inquiry").gte("at", new Date(Date.now() - 3600_000).toISOString());
+  // Flood guard: cap public inquiries per hour, per visitor and across the whole site.
+  const ip = (await headers()).get("x-forwarded-for")?.split(",")[0]?.trim();
+  const { data: recent } = await supabase.from("activity_log").select("details").eq("action", "booking.public_inquiry").gte("at", new Date(Date.now() - 3600_000).toISOString());
   if ((recent?.length ?? 0) >= 20) return { error: "Lots of inquiries right now. Please try again in an hour, or message Lester on Facebook." };
+
+  if (ip && (recent ?? []).filter((r) => r.details?.ip === ip).length >= 5) return { error: "You've sent several inquiries already. Please try again in an hour, or message Lester on Facebook." };
+  // Each inquiry emails the address given, so one address can't be flooded.
+  const { data: mailed } = await supabase.from("email_outbox").select("id").eq("template_key", "inquiry_autoreply").eq("to_email", v.email).gte("created_at", new Date(Date.now() - 86_400_000).toISOString());
+  if ((mailed?.length ?? 0) >= 3) return { error: "We already have your inquiries. Lester will reply by email soon." };
 
   const { data: busy } = await supabase.rpc("public_busy_dates", { p_from: v.event_date, p_to: v.event_date });
   if ((busy as string[] | null)?.length) return { error: "Sorry, that date is already fully booked. Please pick another date." };
@@ -75,7 +83,6 @@ export async function submitInquiry(_prev: InquiryState, fd: FormData): Promise<
     ? await supabase.from("packages").select("rate").eq("id", v.package_id).eq("is_public", true).eq("is_active", true).maybeSingle()
     : { data: null };
   const rate = Number(pkg?.rate ?? 0);
-  const ip = (await headers()).get("x-forwarded-for")?.split(",")[0]?.trim();
   const { data: booking, error } = await supabase.from("bookings").insert({
     client_id: clientId, event_type: v.event_type, event_date: v.event_date, start_time: v.start_time, venue: v.venue,
     package_id: pkg ? v.package_id : null, rate, deposit_amount: Math.round((rate * rules.deposit_percent) / 100),

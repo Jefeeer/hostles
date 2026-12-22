@@ -1,6 +1,18 @@
 import type { MetadataRoute } from 'next';
+import { getContent } from '@/lib/site';
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 3600;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://hostlester.com';
-  return [{ url: `${siteUrl}/`, lastModified: new Date(), changeFrequency: 'monthly', priority: 1 }, { url: `${siteUrl}/videos`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 }, { url: `${siteUrl}/gallery`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 }, { url: `${siteUrl}/ai-info.html`, changeFrequency: 'yearly', priority: 0.4 }, { url: `${siteUrl}/sitemap.html`, changeFrequency: 'yearly', priority: 0.3 }];
+  const { gallery, cover } = await getContent();
+  const abs = (src: string) => new URL(src, siteUrl).href.replace(/&/g, '&amp;'); // Next doesn't escape image URLs
+  return [
+    { url: `${siteUrl}/`, images: [abs(cover.photo)] },
+    { url: `${siteUrl}/wedding-host-tagaytay` },
+    { url: `${siteUrl}/videos` },
+    { url: `${siteUrl}/gallery`, images: gallery.items.map((p) => abs(p.src)) },
+    { url: `${siteUrl}/ai-info.html` },
+    { url: `${siteUrl}/sitemap.html` },
+  ];
 }

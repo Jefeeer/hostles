@@ -265,6 +265,11 @@ Note whether he's mentioned and which sources they cite. Those cited sites are t
 4. **Fresh content:** new videos, photos and GBP posts every month.
 5. **Click-through:** the search title and description are already written to make people click.
 
+### Search pages on the site
+
+- `https://hostlester.com/wedding-host-tagaytay` (added 22 Dec 2026) targets "wedding host Tagaytay" and "wedding emcee Cavite". Reviews, venues and photos come from the website editor; the other text is in the code. Request indexing for it in Search Console and Bing.
+- Debut and corporate pages: add once there are real photos, videos or reviews from those events.
+
 ### Possible next phase for the site (ask the developer)
 
 - **Separate service pages:** e.g. "Wedding host in Tagaytay", "Debut host", "Corporate emcee", each with real photos, videos and reviews from that event type. Pages that match a search closely rank better.

@@ -72,6 +72,7 @@ export default async function Home() {
             <p className="eyebrow">{about.eyebrow}</p>
             <h2 id="about-title">{about.heading}</h2>
             {about.body.split(/\n\s*\n/).map((p, i) => <p key={i}>{p}</p>)}
+            <a className="more" href="/wedding-host-tagaytay">Weddings in Tagaytay &amp; Cavite</a>
           </div>
         </div>
         {about.partners.length > 0 && (
