@@ -19,7 +19,7 @@ export default function GalleryFilter({ areas }: { areas: [string, Photo[]][] })
     {areas.filter(([a]) => active === 'All' || a === active).map(([area, photos]) => (
       <section className="gallery-area" id={area} key={area}>
         <h2>{area}</h2>
-        <div className="photo-grid">{photos.map((p, i) => <img key={i} src={p.src} alt={p.alt} loading="lazy" />)}</div>
+        <div className="photo-grid">{photos.map((p, i) => <img key={i} src={p.src} alt={p.alt} loading="lazy" className={p.wide ? 'wide' : undefined} />)}</div>
       </section>
     ))}
   </>;

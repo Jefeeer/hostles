@@ -11,6 +11,7 @@ import GalleryCarousel from '@/components/site/GalleryCarousel';
 // Cached; saving in the /website editor refreshes it right away (revalidatePath). Hourly refresh as a backstop.
 export const revalidate = 3600;
 
+const GALLERY_FEATURED = 8; // photos per area in the home carousels; /gallery has the rest
 const FEATURED = 3; // featured on the home page; "See more" opens all of them
 
 export default async function Home() {
@@ -119,7 +120,7 @@ export default async function Home() {
             <div className="gallery-block" key={area}>
               <p className="eyebrow">{gallery.eyebrow}</p>
               <h2>{area}</h2>
-              <GalleryCarousel label={area} photos={photos} />
+              <GalleryCarousel label={area} photos={photos.slice(0, GALLERY_FEATURED)} />
             </div>
           ))}
           <a className="more" href="/gallery" target="_blank" rel="noopener">{gallery.moreLabel}</a>

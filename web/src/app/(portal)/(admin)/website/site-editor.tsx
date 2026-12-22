@@ -338,10 +338,10 @@ const TABS: Tab[] = [
       <Text label="Bio" path={["about", "body"]} multiline hint="Leave a blank line between paragraphs." />
       <Media label="Photo" path={["about", "photo"]} />
     </Group>
-    <Group title="Partner suppliers" note="Shown at the end of the About section, one sliding row per group (e.g. Top suppliers, Venues & coordinators, Others), in the order each group first appears in this list. Visitors can swipe each row. The name shows when there is no logo.">
+    <Group title="Partner suppliers" note="Shown at the end of the About section, one sliding row per group (Line 1, Line 2, Line 3; the names are not shown on the site), in the order each group first appears in this list. Visitors can swipe each row. The name shows when there is no logo.">
       <Text label="Section label" path={["about", "partnersLabel"]} wide />
       <List path={["about", "partners"]} label="partner" blank={{ name: "", group: "", logo: "" }} title={(p) => `${p.group || "Others"} · ${p.name}`} thumb={(p) => p.logo}>
-        {(b) => <><Text label="Name" path={[...b, "name"]} /><Text label="Row" path={[...b, "group"]} hint="e.g. Venues & coordinators. Blank = Others" /><Media label="Logo (optional)" path={[...b, "logo"]} /></>}
+        {(b) => <><Text label="Name" path={[...b, "name"]} /><Text label="Row" path={[...b, "group"]} hint="Line 1, Line 2 or Line 3. Not shown on the site." /><Media label="Logo (optional)" path={[...b, "logo"]} /></>}
       </List>
     </Group>
   </> },
@@ -392,7 +392,7 @@ const TABS: Tab[] = [
     <Group title="Photos" note="Photos with the same area become one sliding carousel on the home page, titled with the area name. Carousels appear in the order their area first appears in this list.">
       <List path={["gallery", "items"]} label="photo" blank={{ area: "", src: "", alt: "" }} title={(p) => `${p.area || "No area"} · ${p.alt || "Photo"}`} thumb={(p) => p.src}>
         {(b) => <>
-          <Text label="Area" path={[...b, "area"]} hint="e.g. Filipino Weddings" />
+          <Text label="Area" path={[...b, "area"]} hint="e.g. Filipino Weddings. The home page shows the first 8 photos of each area." />
           <Text label="Description" path={[...b, "alt"]} hint="Read aloud by screen readers" />
           <Media label="Photo" path={[...b, "src"]} />
         </>}

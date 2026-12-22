@@ -18,8 +18,8 @@ export const metadata: Metadata = {
 export default async function WeddingHostPage() {
   const site = await getContent();
   const reviews = site.feedback.items.filter((f) => /wedding/i.test(f.event));
-  const venues = site.about.partners.filter((p) => /venue/i.test(p.group ?? ''));
-  const photos = site.gallery.items.filter((p) => p.area === 'Filipino Weddings'); // the interracial set currently repeats these photos
+  const partners = site.about.partners;
+  const photos = ['Filipino Weddings', 'Interracial Wedding'].flatMap((area) => site.gallery.items.filter((p) => p.area === area).slice(0, 6));
   const service = {
     '@context': 'https://schema.org', '@type': 'Service', name: 'Wedding hosting and emcee', serviceType: 'Wedding host',
     url: `https://hostlester.com${PATH}`, provider: { '@id': 'https://hostlester.com/#business' },
@@ -46,11 +46,11 @@ export default async function WeddingHostPage() {
 
         <h2>Filipino and interracial weddings</h2>
         <p>Lester hosts both Filipino and interracial weddings. One couple wrote that everyone, &ldquo;even our foreign guests&rdquo;, felt included and enjoyed the program.</p>
-        <div className="photo-grid">{photos.map((p, i) => <img key={i} src={p.src} alt={p.alt} loading="lazy" />)}</div>
+        <div className="photo-grid">{photos.map((p, i) => <img key={i} src={p.src} alt={p.alt} loading="lazy" className={p.wide ? 'wide' : undefined} />)}</div>
 
-        {venues.length > 0 && <>
-          <h2>Venues and coordinators Lester works with</h2>
-          <p>{venues.map((v) => v.name).join(', ')}.</p>
+        {partners.length > 0 && <>
+          <h2>Venues and suppliers Lester works with</h2>
+          <p>{partners.map((v) => v.name).join(', ')}.</p>
         </>}
 
         {reviews.length > 0 && <>

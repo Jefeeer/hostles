@@ -7,13 +7,12 @@ const RESUME_MS = 1500; // wait after a swipe/drag before auto-scrolling again
 
 const MIN_ITEMS = 16; // a copy must be wider than the strip, or the loop runs into the scroll edge
 
-// One labelled logo strip per group, alternating direction; each row loops endlessly and can be swiped/dragged on its own.
+// One logo strip per group (group names stay hidden so no supplier is ranked), alternating direction; each row loops endlessly and can be swiped/dragged on its own.
 export default function PartnerMarquee({ rows, label }: { rows: [string, Partner[]][]; label: string }) {
   return (
     <div className="partner-rows" role="region" aria-label={label}>
       {rows.map(([group, partners], i) => (
         <div key={group} className="partner-group">
-          <p className="partner-group-label">{group}</p>
           <Row partners={partners} dir={i % 2 ? -1 : 1} />
         </div>
       ))}

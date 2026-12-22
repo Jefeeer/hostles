@@ -19,7 +19,7 @@
   "cover": {
     "layout": "full",
     "photo": "/assets/lester-cover-2026.jpg",
-    "eyebrow": "Events Host & Voice-over",
+    "eyebrow": "Events Host & Voice-over Talent",
     "title": "Host Lester",
     "lead": "",
     "focus": "center 30%",
@@ -33,234 +33,239 @@
     "partnersLabel": "Partner suppliers",
     "partners": [
       {
-        "name": "Aubrey Tiosen Photo",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/aubrey-tiosen-photo.jpg"
-      },
-      {
-        "name": "Carera Pro Studios",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/carera-pro-studios.jpg"
-      },
-      {
-        "name": "Casa de Corazon the Caterer",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/casa-de-corazon-the-caterer.jpg"
-      },
-      {
-        "name": "Freshminds Photography",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/freshminds-photography.jpg"
-      },
-      {
-        "name": "Jovens Catering Services",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/jovens-catering-services.jpg"
-      },
-      {
-        "name": "Juliann Charlize The Caterer",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/juliann-charlize-the-caterer.jpg"
-      },
-      {
-        "name": "Mavis Catering",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/mavis-catering.jpg"
-      },
-      {
-        "name": "Memory Lane Studios",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/memory-lane-studios.jpg"
-      },
-      {
-        "name": "Studio Axend",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/studio-axend.jpg"
-      },
-      {
-        "name": "The Masterpiece Music Ensemble",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/the-masterpiece-music-ensemble.jpg"
-      },
-      {
-        "name": "Totally Mesmerized Choir and Acoustic Band",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/totally-mesmerized-choir-and-acoustic-band.jpg"
-      },
-      {
-        "name": "Towns Delight Catering and Events",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/towns-delight-catering-and-events.jpg"
-      },
-      {
-        "name": "Vanity Creation by Ricee A",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/vanity-creation-by-ricee-a.jpg"
-      },
-      {
-        "name": "Wedding Image Photography",
-        "group": "Top suppliers",
-        "logo": "/assets/partners/wedding-image-photography.jpg"
-      },
-      {
-        "name": "Alora Countryside Garden",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/alora-countryside-garden.jpg"
-      },
-      {
-        "name": "Alta Terra Hotel Tagaytay",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/alta-terra-hotel-tagaytay.jpg"
-      },
-      {
-        "name": "AsriBali Countryside Garden",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/asribali-countryside-garden.jpg"
-      },
-      {
-        "name": "Be Lovely Events",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/be-lovely-events.jpg"
-      },
-      {
-        "name": "CC Events Management and Services",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/cc-events-management-and-services.jpg"
-      },
-      {
         "name": "Elia Events Place Tagaytay",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/elia-events-place-tagaytay.jpg"
       },
       {
-        "name": "EMS by Anna Sotto",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/ems-by-anna-sotto.jpg"
-      },
-      {
-        "name": "Events by Rachelle",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/events-by-rachelle.jpg"
-      },
-      {
         "name": "Farm Hills Garden",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/farm-hills-garden.jpg"
       },
       {
-        "name": "Go Events",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/go-events.jpg"
-      },
-      {
         "name": "Hacienda Solange",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/hacienda-solange.jpg"
       },
       {
         "name": "Hillcreek Gardens Tagaytay",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/hillcreek-gardens-tagaytay.jpg"
       },
       {
         "name": "Jardin de Milagros Tagaytay",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/jardin-de-milagros-tagaytay.jpg"
       },
       {
         "name": "Jennifer Wedding and Events",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/jennifer-wedding-and-events.jpg"
       },
       {
-        "name": "Kayama Mountain Resort and Events Place",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/kayama-mountain-resort-and-events-place.jpg"
+        "name": "Jovens Catering Services",
+        "group": "Line 1",
+        "logo": "/assets/partners/jovens-catering-services.jpg"
       },
       {
-        "name": "Let’s Plan It Together Event Services",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/lets-plan-it-together-event-services.jpg"
+        "name": "Kasalang Tagaytay EXPO",
+        "group": "Line 1",
+        "logo": "/assets/partners/kasalang-tagaytay-expo.jpg"
       },
       {
-        "name": "Mariel’s Garden",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/mariels-garden.jpg"
+        "name": "Mavis Catering",
+        "group": "Line 1",
+        "logo": "/assets/partners/mavis-catering.jpg"
       },
       {
         "name": "Rommel Espera Events Management",
-        "group": "Venues & coordinators",
+        "group": "Line 1",
         "logo": "/assets/partners/rommel-espera-events-management.jpg"
       },
       {
-        "name": "Serenescapes Bed and Breakfast",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/serenescapes-bed-and-breakfast.jpg"
+        "name": "Ad Meliora Countryside Garden",
+        "group": "Line 2",
+        "logo": "/assets/partners/ad-meliora-countryside-garden.jpg"
       },
       {
-        "name": "Soiree Events Place",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/soiree-events-place.jpg"
+        "name": "Alora Countryside Garden",
+        "group": "Line 2",
+        "logo": "/assets/partners/alora-countryside-garden.jpg"
       },
       {
-        "name": "STAT Events and Trends",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/stat-events-and-trends.jpg"
+        "name": "Alta Terra Hotel Tagaytay",
+        "group": "Line 2",
+        "logo": "/assets/partners/alta-terra-hotel-tagaytay.jpg"
       },
       {
-        "name": "Trabiesa Tagaytay",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/trabiesa-tagaytay.jpg"
+        "name": "AsriBali Countryside Garden",
+        "group": "Line 2",
+        "logo": "/assets/partners/asribali-countryside-garden.jpg"
       },
       {
-        "name": "Viridis Countryside Garden",
-        "group": "Venues & coordinators",
-        "logo": "/assets/partners/viridis-countryside-garden.jpg"
+        "name": "Casa de Corazon the Caterer",
+        "group": "Line 2",
+        "logo": "/assets/partners/casa-de-corazon-the-caterer.jpg"
       },
       {
-        "name": "Artuz 101 Professional Lights and Sounds",
-        "group": "Others",
-        "logo": "/assets/partners/artuz-101-professional-lights-and-sounds.jpg"
-      },
-      {
-        "name": "Beat Audio Lights and Sounds",
-        "group": "Others",
-        "logo": "/assets/partners/beat-audio-lights-and-sounds.jpg"
+        "name": "CC Events Management and Services",
+        "group": "Line 2",
+        "logo": "/assets/partners/cc-events-management-and-services.jpg"
       },
       {
         "name": "DJ Hayme Concepcion",
-        "group": "Others",
+        "group": "Line 2",
         "logo": "/assets/partners/dj-hayme-concepcion.jpg"
       },
       {
         "name": "DJ Pey Bacos",
-        "group": "Others",
+        "group": "Line 2",
         "logo": "/assets/partners/dj-pey-bacos.jpg"
       },
       {
+        "name": "EMS by Anna Sotto",
+        "group": "Line 2",
+        "logo": "/assets/partners/ems-by-anna-sotto.jpg"
+      },
+      {
+        "name": "Go Events",
+        "group": "Line 2",
+        "logo": "/assets/partners/go-events.jpg"
+      },
+      {
+        "name": "Juliann Charlize The Caterer",
+        "group": "Line 2",
+        "logo": "/assets/partners/juliann-charlize-the-caterer.jpg"
+      },
+      {
+        "name": "Kayama Mountain Resort and Events Place",
+        "group": "Line 2",
+        "logo": "/assets/partners/kayama-mountain-resort-and-events-place.jpg"
+      },
+      {
+        "name": "Let’s Plan It Together Event Services",
+        "group": "Line 2",
+        "logo": "/assets/partners/lets-plan-it-together-event-services.jpg"
+      },
+      {
+        "name": "STAT Events and Trends",
+        "group": "Line 2",
+        "logo": "/assets/partners/stat-events-and-trends.jpg"
+      },
+      {
+        "name": "Trabiesa Tagaytay",
+        "group": "Line 2",
+        "logo": "/assets/partners/trabiesa-tagaytay.jpg"
+      },
+      {
+        "name": "Viridis Countryside Garden",
+        "group": "Line 2",
+        "logo": "/assets/partners/viridis-countryside-garden.jpg"
+      },
+      {
+        "name": "Artuz 101 Professional Lights and Sounds",
+        "group": "Line 3",
+        "logo": "/assets/partners/artuz-101-professional-lights-and-sounds.jpg"
+      },
+      {
+        "name": "Aubrey Tiosen Photo",
+        "group": "Line 3",
+        "logo": "/assets/partners/aubrey-tiosen-photo.jpg"
+      },
+      {
+        "name": "Be Lovely Events",
+        "group": "Line 3",
+        "logo": "/assets/partners/be-lovely-events.jpg"
+      },
+      {
+        "name": "Beat Audio Lights and Sounds",
+        "group": "Line 3",
+        "logo": "/assets/partners/beat-audio-lights-and-sounds.jpg"
+      },
+      {
+        "name": "Carera Pro Studios",
+        "group": "Line 3",
+        "logo": "/assets/partners/carera-pro-studios.jpg"
+      },
+      {
         "name": "DT Lights and Sounds",
-        "group": "Others",
+        "group": "Line 3",
         "logo": "/assets/partners/dt-lights-and-sounds.jpg"
       },
       {
+        "name": "Events by Rachelle",
+        "group": "Line 3",
+        "logo": "/assets/partners/events-by-rachelle.jpg"
+      },
+      {
+        "name": "Freshminds Photography",
+        "group": "Line 3",
+        "logo": "/assets/partners/freshminds-photography.jpg"
+      },
+      {
         "name": "JRX Lights and Sounds",
-        "group": "Others",
+        "group": "Line 3",
         "logo": "/assets/partners/jrx-lights-and-sounds.jpg"
       },
       {
-        "name": "Kasalang Tagaytay EXPO",
-        "group": "Others",
-        "logo": "/assets/partners/kasalang-tagaytay-expo.jpg"
+        "name": "Mariel’s Garden",
+        "group": "Line 3",
+        "logo": "/assets/partners/mariels-garden.jpg"
+      },
+      {
+        "name": "Memory Lane Studios",
+        "group": "Line 3",
+        "logo": "/assets/partners/memory-lane-studios.jpg"
       },
       {
         "name": "Niz Lights and Sounds",
-        "group": "Others",
+        "group": "Line 3",
         "logo": "/assets/partners/niz-lights-and-sounds.jpg"
       },
       {
+        "name": "Serenescapes Bed and Breakfast",
+        "group": "Line 3",
+        "logo": "/assets/partners/serenescapes-bed-and-breakfast.jpg"
+      },
+      {
+        "name": "Soiree Events Place",
+        "group": "Line 3",
+        "logo": "/assets/partners/soiree-events-place.jpg"
+      },
+      {
         "name": "Storm Audio Lights and Sounds",
-        "group": "Others",
+        "group": "Line 3",
         "logo": "/assets/partners/storm-audio-lights-and-sounds.jpg"
+      },
+      {
+        "name": "Studio Axend",
+        "group": "Line 3",
+        "logo": "/assets/partners/studio-axend.jpg"
+      },
+      {
+        "name": "The Masterpiece Music Ensemble",
+        "group": "Line 3",
+        "logo": "/assets/partners/the-masterpiece-music-ensemble.jpg"
+      },
+      {
+        "name": "Totally Mesmerized Choir and Acoustic Band",
+        "group": "Line 3",
+        "logo": "/assets/partners/totally-mesmerized-choir-and-acoustic-band.jpg"
+      },
+      {
+        "name": "Towns Delight Catering and Events",
+        "group": "Line 3",
+        "logo": "/assets/partners/towns-delight-catering-and-events.jpg"
+      },
+      {
+        "name": "Vanity Creation by Ricee A",
+        "group": "Line 3",
+        "logo": "/assets/partners/vanity-creation-by-ricee-a.jpg"
+      },
+      {
+        "name": "Wedding Image Photography",
+        "group": "Line 3",
+        "logo": "/assets/partners/wedding-image-photography.jpg"
       }
     ]
   },
@@ -291,6 +296,27 @@
         "place": "Party games",
         "src": "/assets/videos/bingo-elimination.mp4",
         "poster": "/assets/videos/bingo-elimination.jpg",
+        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
+      },
+      {
+        "title": "Live Voice-Over at a Wedding",
+        "place": "Wedding voice-over",
+        "src": "/assets/videos/live-voice-over-wedding.mp4",
+        "poster": "/assets/videos/live-voice-over-wedding.jpg",
+        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
+      },
+      {
+        "title": "Live Voice-Over at a Wedding, Part 2",
+        "place": "Wedding voice-over",
+        "src": "/assets/videos/live-voice-over-wedding-2.mp4",
+        "poster": "/assets/videos/live-voice-over-wedding-2.jpg",
+        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
+      },
+      {
+        "title": "Start Your Savings Journey with RCBC",
+        "place": "Brand video",
+        "src": "/assets/videos/rcbc-savings.mp4",
+        "poster": "/assets/videos/rcbc-savings.jpg",
         "facebook": "https://www.facebook.com/LesterEventsHost/videos"
       }
     ]
@@ -350,23 +376,398 @@
     "items": [
       {
         "area": "Interracial Wedding",
-        "src": "/assets/wedding-walk.jpg",
-        "alt": "Bride and groom walking hand in hand down a tree-lined road"
+        "src": "/assets/gallery/interracial-wedding-soiree-events-place-2026.webp",
+        "alt": "Host Lester with an interracial couple at Soiree Events Place"
       },
       {
         "area": "Interracial Wedding",
-        "src": "/assets/wedding-staircase.jpg",
-        "alt": "Bride and groom coming down an ornate wrought-iron staircase"
+        "src": "/assets/gallery/american-wedding-hillcreek-gardens-tagaytay.webp",
+        "alt": "Host Lester with the couple at an American wedding at Hillcreek Gardens Tagaytay"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/indian-wedding-hillcreek-gardens-tagaytay.webp",
+        "alt": "Host Lester with the couple at an Indian wedding at Hillcreek Gardens Tagaytay"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/middle-eastern-wedding-blue-moon-illustrados.webp",
+        "alt": "Host Lester with the couple at a Middle Eastern wedding at Blue Moon Illustrados",
+        "wide": true
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/interracial-wedding-narra-hill-2026.webp",
+        "alt": "Host Lester with an interracial couple in patterned outfits at Narra Hill"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/french-wedding-hillcreek-gardens-tagaytay.webp",
+        "alt": "Host Lester with the couple at a French wedding at Hillcreek Gardens Tagaytay"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/interracial-wedding-soiree-events-place-2025.webp",
+        "alt": "Host Lester with an interracial couple under a Better Together sign at Soiree Events Place"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/interracial-wedding-trabiesa-tagaytay.webp",
+        "alt": "Host Lester in a barong with an interracial couple at Trabiesa Tagaytay"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/bhutanese-wedding-manila.webp",
+        "alt": "Host Lester with the couple at a Bhutanese wedding in Manila"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/wedding-host-narra-hill-2026.webp",
+        "alt": "Host Lester behind the bride and groom on a gold sofa at Narra Hill"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/wedding-emcee-trabiesa-tagaytay.webp",
+        "alt": "Host Lester holding a microphone with the bride and groom at Trabiesa Tagaytay"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/interracial-wedding-narra-hill-2025.webp",
+        "alt": "Host Lester with an interracial couple at Narra Hill"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/wedding-hillcreek-gardens-2026.webp",
+        "alt": "Host Lester behind the bride and groom at their table at Hillcreek Gardens"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/wedding-pico-de-loro.webp",
+        "alt": "Host Lester with the bride and groom at Pico de Loro"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/wedding-el-pueblo-de-hermano.webp",
+        "alt": "Host Lester with a couple at El Pueblo de Hermano by Cocotel"
+      },
+      {
+        "area": "Interracial Wedding",
+        "src": "/assets/gallery/interracial-wedding-alta-veranda-de-tibig.webp",
+        "alt": "Bride and groom among pink flowers and candles at Alta Veranda de Tibig",
+        "wide": true
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-serenescapes.webp",
+        "alt": "Host Lester with the bride and groom at Serenescapes Bed and Breakfast"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-club-ananda.webp",
+        "alt": "Host Lester celebrating with the bride and groom at Club Ananda"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-soiree-events-place.webp",
+        "alt": "Host Lester with the bride and groom at Soiree Events Place"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-cafe-agapita.webp",
+        "alt": "Host Lester and two co-hosts with the bride and groom at Cafe Agapita",
+        "wide": true
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-taal-vista-hotel.webp",
+        "alt": "Host Lester with the bride and groom at Taal Vista Hotel"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-alta-veranda-de-tibig-2025.webp",
+        "alt": "Host Lester seated with the bride and groom at Alta Veranda de Tibig"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-tagaytay-flowers.webp",
+        "alt": "Host Lester joking with the bride and groom at a Tagaytay wedding"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-alta-veranda-de-tibig-2024.webp",
+        "alt": "Host Lester with the bride and groom at an outdoor ceremony at Alta Veranda de Tibig",
+        "wide": true
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-farm-hills-garden-2026.webp",
+        "alt": "Host Lester with the bride and groom at Farm Hills Garden"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-tagaytay-highlands.webp",
+        "alt": "Host Lester with the bride and groom at Tagaytay Highlands"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-hacienda-solange.webp",
+        "alt": "Host Lester with the bride and groom at Hacienda Solange"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-viridis-countryside-garden.webp",
+        "alt": "Host Lester with a couple at Viridis Countryside Garden"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-elia-events-place.webp",
+        "alt": "Host Lester seated with the bride and groom at Elia Events Place"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-balai-taal.webp",
+        "alt": "Host Lester with the bride and groom at Balai Taal"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-villa-d-este-2026.webp",
+        "alt": "Host Lester with the bride and groom at Villa D Este"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-villa-d-este-tagaytay.webp",
+        "alt": "Host Lester and team behind the bride and groom at Villa D Este Tagaytay"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-soiree-events-place-2026.webp",
+        "alt": "Host Lester with the bride and groom at Soiree Events Place"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-palacio-de-maynila.webp",
+        "alt": "Host Lester with the bride and groom at Palacio de Maynila"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-the-glens-tagaytay.webp",
+        "alt": "Host Lester with the bride and groom at The Glens Tagaytay"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-sefriya-batangas.webp",
+        "alt": "Host Lester with the bride and groom at Sefriya in Batangas"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-lipa-batangas.webp",
+        "alt": "Host Lester with the bride and groom at a wedding in Lipa, Batangas"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-liesils-tagaytay.webp",
+        "alt": "Host Lester with the bride and groom at Liesils Tagaytay"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-leanels.webp",
+        "alt": "Host Lester with the bride and groom at Leanels"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-grandeur-palace.webp",
+        "alt": "Host Lester with the bride and groom at Grandeur Palace"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-tagaytay-barong.webp",
+        "alt": "Host Lester in a barong with the bride and groom at a Tagaytay wedding"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-adrianos-events-place.webp",
+        "alt": "Host Lester with the bride and groom at Adrianos Events Place"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-pulo-events-place.webp",
+        "alt": "Host Lester with the bride and groom at Pulo Events Place"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-lakehall.webp",
+        "alt": "Host Lester with the bride and groom at Lakehall"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-hillbarn-tagaytay.webp",
+        "alt": "Host Lester with the bride and groom at Hillbarn Tagaytay"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-alta-veranda-el-pabellon.webp",
+        "alt": "Host Lester with the bride and groom at El Pabelion, Alta Veranda de Tibig"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-farm-hills-garden.webp",
+        "alt": "Host Lester with the bride and groom at Farm Hills Garden"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/repeat-client-farm-hills-garden.webp",
+        "alt": "Host Lester with repeat clients at Farm Hills Garden"
+      },
+      {
+        "area": "Filipino Weddings",
+        "src": "/assets/gallery/filipino-wedding-reception.webp",
+        "alt": "Host Lester with the bride and groom at their wedding reception"
       },
       {
         "area": "Filipino Weddings",
         "src": "/assets/allen-khrishia.jpg",
-        "alt": "Allen and Khrishia walking through a garden at Chateau Trouvaille"
+        "alt": "Allen and Khrishia walking through a garden at Chateau Trouvaille",
+        "wide": true
       },
       {
         "area": "Filipino Weddings",
         "src": "/assets/erick-shayne.jpg",
-        "alt": "Erick and Shayne on a wrought-iron staircase at Antigo de la Cumbre"
+        "alt": "Erick and Shayne on a wrought-iron staircase at Antigo de la Cumbre",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/debut-alta-veranda-de-tibig.webp",
+        "alt": "Host Lester hosting an 18th birthday at Alta Veranda de Tibig",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/team-payaman-fair-2024.webp",
+        "alt": "Host Lester on stage at Team Payaman Fair 2024",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/chapters-taal-vista-hotel.webp",
+        "alt": "Host Lester and co-hosts on stage at Chapters, Taal Vista Hotel",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-towns-delight-host.webp",
+        "alt": "Host Lester speaking at the Alta Veranda and Towns Delight food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-hillcreek-gardens-stage.webp",
+        "alt": "Host Lester on stage at the Hillcreek Gardens grand food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/gourmet-stories-farm-hills-garden.webp",
+        "alt": "Host Lester with fellow hosts and guests at Gourmet Stories, Farm Hills Garden",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-rekados-host.webp",
+        "alt": "Host Lester on stage at the Alta Veranda and Rekados food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/kasalang-tagaytay-wedding-expo.webp",
+        "alt": "Host Lester with the hosts on stage at the Kasalang Tagaytay wedding expo",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/debut-vivere-hotel-alabang.webp",
+        "alt": "Host Lester with the debutante at an 18th birthday at Vivere Hotel Alabang"
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/philcom-christmas-party-2026.webp",
+        "alt": "Host Lester at the Philcom Denim and Diamonds Christmas party"
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/team-payaman-fair-2024-hosting.webp",
+        "alt": "Host Lester hosting at Team Payaman Fair 2024",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/team-payaman-fair-2024-stage.webp",
+        "alt": "Host Lester with co-hosts at Team Payaman Fair 2024",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/birthday-santa-cruz-laguna.webp",
+        "alt": "Host Lester with a guest at a birthday in Santa Cruz, Laguna"
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/kasalang-tagaytay-expo-hosts.webp",
+        "alt": "Host Lester with the Kasalang Tagaytay wedding expo hosts",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/gourmet-stories-hosts.webp",
+        "alt": "Host Lester with fellow hosts at Gourmet Stories, Farm Hills Garden",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/event-host-lester-flowers.webp",
+        "alt": "Host Lester with a guest holding yellow flowers"
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-rekados-guests.webp",
+        "alt": "Host Lester with guests at the Alta Veranda and Rekados food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-rekados-team.webp",
+        "alt": "Host Lester with the event team at the Alta Veranda and Rekados food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/alta-veranda-rekados-setup.webp",
+        "alt": "Table setup for the Alta Veranda and Rekados food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-towns-delight-team.webp",
+        "alt": "The event team at the Alta Veranda and Towns Delight food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/alta-veranda-towns-delight-venue.webp",
+        "alt": "Guests at the Alta Veranda and Towns Delight food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/food-tasting-hillcreek-gardens-team.webp",
+        "alt": "Host Lester with the team at the Hillcreek Gardens grand food tasting",
+        "wide": true
+      },
+      {
+        "area": "Beyond Weddings",
+        "src": "/assets/gallery/hillcreek-gardens-food-tasting-venue.webp",
+        "alt": "Dining hall set up for the Hillcreek Gardens grand food tasting",
+        "wide": true
       },
       {
         "area": "Beyond Weddings",

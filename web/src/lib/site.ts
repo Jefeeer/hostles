@@ -9,7 +9,7 @@ import DEFAULT_SITE from "./site-default.json";
 
 export type Video = { title: string; place: string; src: string; poster: string; facebook: string };
 export type Feedback = { name: string; event: string; photo: string; text: string };
-export type Photo = { area: string; src: string; alt: string };
+export type Photo = { area: string; src: string; alt: string; wide?: boolean };
 export type Partner = { name: string; logo: string; group?: string };
 export type Faq = { q: string; a: string };
 
