@@ -17,7 +17,7 @@ export type Site = {
   meta: { title: string; description: string };
   logo: string;
   nav: { about: string; videos: string; feedback: string; gallery: string; inquiry: string };
-  socials: { facebook: string; instagram: string; tiktok: string };
+  socials: { facebook: string; instagram: string; tiktok: string; youtube?: string };
   cover: { layout: "split" | "full"; photo: string; focus?: string; eyebrow: string; title: string; lead: string; cta?: string };
   about: { photo: string; eyebrow: string; heading: string; body: string; partnersLabel: string; partners: Partner[] };
   videos: { eyebrow: string; heading: string; facebookLabel: string; moreLabel: string; pageEyebrow: string; pageHeading: string; items: Video[] };

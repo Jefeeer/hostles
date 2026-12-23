@@ -451,6 +451,7 @@ const TABS: Tab[] = [
       <Text label="Facebook" path={["socials", "facebook"]} wide />
       <Text label="Instagram" path={["socials", "instagram"]} wide />
       <Text label="TikTok" path={["socials", "tiktok"]} wide />
+      <Text label="YouTube" path={["socials", "youtube"]} wide />
     </Group>
   </> },
 ];

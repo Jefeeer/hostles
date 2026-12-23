@@ -14,7 +14,8 @@
   "socials": {
     "facebook": "https://www.facebook.com/LesterEventsHost",
     "instagram": "https://www.instagram.com/hostlester/",
-    "tiktok": "https://www.tiktok.com/@hostlester"
+    "tiktok": "https://www.tiktok.com/@hostlester",
+    "youtube": "https://www.youtube.com/channel/UCBSL9niW9ocYY7gjwONZUsg"
   },
   "cover": {
     "layout": "full",
@@ -278,24 +279,17 @@
     "pageHeading": "All videos",
     "items": [
       {
+        "title": "RCBC with Host Lester",
+        "place": "Brand video",
+        "src": "/assets/videos/rcbc-savings.mp4",
+        "poster": "/assets/videos/rcbc-savings.jpg",
+        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
+      },
+      {
         "title": "Host Lester 2026 Video Reel",
         "place": "Opening reel",
         "src": "/assets/videos/reel-opening.mp4",
         "poster": "/assets/videos/reel-opening.jpg",
-        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
-      },
-      {
-        "title": "Host Lester 2027 Video Reel",
-        "place": "Highlights reel",
-        "src": "/assets/videos/reel-2027.mp4",
-        "poster": "/assets/videos/reel-2027.jpg",
-        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
-      },
-      {
-        "title": "Bingo Elimination Instructions",
-        "place": "Party games",
-        "src": "/assets/videos/bingo-elimination.mp4",
-        "poster": "/assets/videos/bingo-elimination.jpg",
         "facebook": "https://www.facebook.com/LesterEventsHost/videos"
       },
       {
@@ -313,10 +307,17 @@
         "facebook": "https://www.facebook.com/LesterEventsHost/videos"
       },
       {
-        "title": "Start Your Savings Journey with RCBC",
-        "place": "Brand video",
-        "src": "/assets/videos/rcbc-savings.mp4",
-        "poster": "/assets/videos/rcbc-savings.jpg",
+        "title": "Host Lester 2027 Video Reel",
+        "place": "Highlights reel",
+        "src": "/assets/videos/reel-2027.mp4",
+        "poster": "/assets/videos/reel-2027.jpg",
+        "facebook": "https://www.facebook.com/LesterEventsHost/videos"
+      },
+      {
+        "title": "Bingo Elimination Instructions",
+        "place": "Party games",
+        "src": "/assets/videos/bingo-elimination.mp4",
+        "poster": "/assets/videos/bingo-elimination.jpg",
         "facebook": "https://www.facebook.com/LesterEventsHost/videos"
       }
     ]
