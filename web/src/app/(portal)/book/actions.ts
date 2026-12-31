@@ -1,10 +1,8 @@
 "use server";
 
-import { format } from "date-fns";
 import { headers } from "next/headers";
 import { z } from "zod";
 import { logActivity } from "@/lib/activity";
-import { ConflictError, transitionBooking } from "@/lib/automations";
 import { getBooking } from "@/lib/data";
 import { sendTemplateEmail } from "@/lib/email";
 import { todayISO } from "@/lib/format";
@@ -38,7 +36,7 @@ const schema = z.object({
   message: z.string().trim().max(2000).optional().transform((v) => v || null),
 });
 
-export type InquiryState = { error?: string; ok?: boolean; held?: boolean } | undefined;
+export type InquiryState = { error?: string; ok?: boolean } | undefined;
 
 export async function submitInquiry(_prev: InquiryState, fd: FormData): Promise<InquiryState> {
   // Bot traps: a hidden field humans never fill, and a minimum time on the page.
@@ -63,9 +61,6 @@ export async function submitInquiry(_prev: InquiryState, fd: FormData): Promise<
   // Each inquiry emails the address given, so one address can't be flooded.
   const { data: mailed } = await supabase.from("email_outbox").select("id").eq("template_key", "inquiry_autoreply").eq("to_email", v.email).gte("created_at", new Date(Date.now() - 86_400_000).toISOString());
   if ((mailed?.length ?? 0) >= 3) return { error: "We already have your inquiries. Lester will reply by email soon." };
-
-  const { data: busy } = await supabase.rpc("public_busy_dates", { p_from: v.event_date, p_to: v.event_date });
-  if ((busy as string[] | null)?.length) return { error: "Sorry, that date is already fully booked. Please pick another date." };
 
   // Reuse the client record if this email has booked before.
   const { data: existing } = await supabase.from("clients").select("id").eq("email", v.email.toLowerCase()).limit(1).maybeSingle();
@@ -95,23 +90,20 @@ export async function submitInquiry(_prev: InquiryState, fd: FormData): Promise<
     summary: `New inquiry from the booking page: ${v.full_name}`, details: { ip },
   });
 
-  // Hold the date if it's clear; otherwise leave it as an inquiry for Lester to sort out.
-  let held = true;
-  try {
-    await transitionBooking(supabase, booking.id, "on_hold", { actor: "client", reason: "Booking page inquiry" });
-  } catch (e) {
-    if (!(e instanceof ConflictError)) throw e;
-    held = false;
-  }
+  // Stays an inquiry, never a hold or a "fully booked" refusal: Lester works from the email, not the portal, so he checks the date himself.
 
   const b = (await getBooking(supabase, booking.id))!;
-  const fields = {
+  const fields: Record<string, string> = {
     ...bookingFields(b, rules),
     booking_url: `${appUrl()}/bookings/${b.id}`,
-    hold_line: held && b.hold_expires_at ? ` and I'm holding the date for you until ${format(new Date(b.hold_expires_at), "MMMM d")}` : "",
+    hold_line: "",
   };
   const { notify_email } = await getEmailSettings(supabase);
-  await sendTemplateEmail(supabase, { key: "new_inquiry_admin", to: notify_email, bookingId: b.id, dedupeKey: `new_inquiry_admin:${b.id}`, fields, actor: "client", replyTo: v.email });
+  // The alert template has no guests/message fields, so they go under the venue; otherwise they'd only show in the portal.
+  const venue = [fields.venue, v.guest_count && `Guests: ${v.guest_count}`, v.message && `Message: ${v.message}`].filter(Boolean).join("\n");
+  const alert = await sendTemplateEmail(supabase, { key: "new_inquiry_admin", to: notify_email, bookingId: b.id, dedupeKey: `new_inquiry_admin:${b.id}`, fields: { ...fields, venue }, actor: "client", replyTo: v.email });
+  // Lester only sees the email, so don't thank the visitor if it never went out.
+  if (alert.status === "failed" || alert.status === "skipped") return { error: "Sorry, we couldn't send your inquiry. Please message Lester on Facebook." };
   await sendTemplateEmail(supabase, { key: "inquiry_autoreply", to: v.email, bookingId: b.id, dedupeKey: `inquiry_autoreply:${b.id}`, fields, actor: "client" });
-  return { ok: true, held };
+  return { ok: true };
 }

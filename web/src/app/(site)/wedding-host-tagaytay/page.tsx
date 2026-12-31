@@ -65,7 +65,7 @@ export default async function WeddingHostPage() {
         </>}
 
         <h2>How to book</h2>
-        <p>Send your date, venue and ceremony time through the <Link href="/#inquire">inquiry form</Link>. If the date is open, it is held for you while Lester gets back to you. Rates depend on the date, venue and length of the program. You can also <Link href="/videos">watch his videos</Link> first.</p>
+        <p>Send your date, venue and ceremony time through the <Link href="/#inquire">inquiry form</Link>. Lester will check the date and get back to you. Rates depend on the date, venue and length of the program. You can also <Link href="/videos">watch his videos</Link> first.</p>
       </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
     </main>

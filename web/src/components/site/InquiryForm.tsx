@@ -13,7 +13,7 @@ export default function InquiryForm({ inquiry }: { inquiry: Site['inquiry'] }) {
   if (state?.ok) {
     return (
       <p id="inquiry-status" role="status" aria-live="polite">
-        Thank you! Your inquiry is in. {state.held ? 'Your date is on hold while Lester gets back to you.' : 'Lester will check the date and get back to you.'} A confirmation is on its way to your email.
+        Thank you! Your inquiry is in. Lester will check the date and get back to you. A confirmation is on its way to your email.
       </p>
     );
   }

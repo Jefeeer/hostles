@@ -24,7 +24,7 @@ export function InquiryForm({ busy, today, packages }: { busy: string[]; today: 
       <div role="status" className="rounded-xl bg-emerald-50 p-6 text-center text-emerald-950 dark:bg-emerald-950 dark:text-emerald-50">
         <CircleCheck className="mx-auto size-10 text-emerald-600" />
         <p className="mt-3 text-lg font-bold">Thank you! Your inquiry is in.</p>
-        <p className="mt-1 text-sm">{state.held ? "Your date is on hold while Lester gets back to you." : "Lester will check the date and get back to you."} A confirmation is on its way to your email.</p>
+        <p className="mt-1 text-sm">Lester will check the date and get back to you. A confirmation is on its way to your email.</p>
       </div>
     );
   }

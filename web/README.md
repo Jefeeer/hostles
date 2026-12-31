@@ -77,8 +77,8 @@ The refresh token is stored AES-256-GCM-encrypted. Holds appear as `[HOLD] …` 
 
 - **Client page `/p/<token>`**: booking details, balance, payment instructions, proof upload (JPG/PNG/WEBP/HEIC/PDF, 4 MB, file type checked by content), signed-contract download. Links arrive in the signed, receipt and reminder emails, or use **Get client page link** on a booking to share by Messenger. Proofs land unverified; view and verify them on the booking.
 - **Proof storage**: the private Supabase Storage bucket `payment-proofs` (created by the migration). Demo mode keeps files in memory.
-- **Reminders** (Settings → Reminders): balance due soon / on the day, program request, thank-you + review (fully paid only), holds expiring, and a morning digest to you. Each goes out once per booking. Vercel Cron calls `/api/cron/daily` at 00:00 UTC (8:00 AM Manila) with `CRON_SECRET`. On localhost use **Run today's reminders now**.
-- **Public booking page `/book`**: packages, a calendar that only crosses out fully booked dates (no details shown), and an inquiry form. Each inquiry creates the client and booking, holds the date when it's clear, alerts you and auto-replies. Spam guards: a hidden field, a minimum fill time, and 20 inquiries an hour site-wide.
+- **Reminders** (Settings → Reminders): balance due soon / on the day, program request, thank-you + review (fully paid only), holds expiring, and a morning digest to you. Each goes out once per booking. The daily cron is **off** while the portal is not in use; to turn it back on, add `"crons": [{ "path": "/api/cron/daily", "schedule": "0 0 * * *" }]` to `vercel.json` (needs `CRON_SECRET`). On localhost use **Run today's reminders now**.
+- **Public booking page `/book`**: packages, a calendar that only crosses out fully booked dates (no details shown), and an inquiry form. Each inquiry creates the client and booking (as an inquiry; it doesn't hold the date), alerts you and auto-replies. Spam guards: a hidden field, a minimum fill time, and 20 inquiries an hour site-wide.
 
 ### Phase 4 pieces
 
